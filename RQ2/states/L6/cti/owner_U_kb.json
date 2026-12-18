@@ -1,0 +1,14 @@
+[
+  {
+    "decayed": false,
+    "expiry_strikes": 2,
+    "seen_in_feed": true,
+    "snapshot_id": "RQ2-S6-U-OBS-02",
+    "source_id": "SRC-CHECKPOINT-GOBRUTE",
+    "status": "ownership_withdrawn",
+    "to_ids": false,
+    "type": "user-agent",
+    "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3k (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "withdrawal_signal": "to_ids=0"
+  }
+]

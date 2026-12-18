@@ -1,0 +1,65 @@
+{
+  "bindings": [
+    {
+      "deployed_marker": "rq1_b1_01_guest_c2_ipport|B1AccessFirewall|IpTables",
+      "device": "B1AccessFirewall",
+      "nsf": "IpTables",
+      "rule_id": "12c84cf7a1f2de7da8015d13a80fce714bc42bd7f3f8b3de0749d6d7b1a14c42"
+    },
+    {
+      "deployed_marker": "rq1_b1_01_guest_c2_ipport|GuestFirewall|IpTables",
+      "device": "GuestFirewall",
+      "nsf": "IpTables",
+      "rule_id": "deb113b9aed004753c6febb69cfbdbf8234caec8cbd9163b6e070a07f77c9329"
+    }
+  ],
+  "operations": [
+    {
+      "device": "B1AccessFirewall",
+      "execution_result": "ok",
+      "job_id": "B1-p2_add-harness-12c84cf7a1f2de7da8015d13a80fce714bc42bd7f3f8b3de0749d6d7b1a14c42",
+      "kind": "add",
+      "nsf": "IpTables",
+      "operation_id": "add:12c84cf7a1f2de7da8015d13a80fce714bc42bd7f3f8b3de0749d6d7b1a14c42",
+      "rule_id": "12c84cf7a1f2de7da8015d13a80fce714bc42bd7f3f8b3de0749d6d7b1a14c42",
+      "status": "verified",
+      "verified_rule_present": true
+    },
+    {
+      "device": "GuestFirewall",
+      "execution_result": "ok",
+      "job_id": "B1-P1-harness-deb113b9aed004753c6febb69cfbdbf8234caec8cbd9163b6e070a07f77c9329",
+      "kind": "add",
+      "nsf": "IpTables",
+      "operation_id": "add:deb113b9aed004753c6febb69cfbdbf8234caec8cbd9163b6e070a07f77c9329",
+      "rule_id": "deb113b9aed004753c6febb69cfbdbf8234caec8cbd9163b6e070a07f77c9329",
+      "status": "verified",
+      "verified_rule_present": true
+    },
+    {
+      "device": "B1AccessFirewall",
+      "execution_result": "ok",
+      "job_id": "B1-P4-harness-12c84cf7a1f2de7da8015d13a80fce714bc42bd7f3f8b3de0749d6d7b1a14c42",
+      "kind": "remove",
+      "nsf": "IpTables",
+      "operation_id": "remove:12c84cf7a1f2de7da8015d13a80fce714bc42bd7f3f8b3de0749d6d7b1a14c42",
+      "rule_id": "12c84cf7a1f2de7da8015d13a80fce714bc42bd7f3f8b3de0749d6d7b1a14c42",
+      "status": "verified",
+      "verified_rule_present": false
+    },
+    {
+      "device": "GuestFirewall",
+      "execution_result": "ok",
+      "job_id": "B1-p2_remove-harness-deb113b9aed004753c6febb69cfbdbf8234caec8cbd9163b6e070a07f77c9329",
+      "kind": "remove",
+      "nsf": "IpTables",
+      "operation_id": "remove:deb113b9aed004753c6febb69cfbdbf8234caec8cbd9163b6e070a07f77c9329",
+      "rule_id": "deb113b9aed004753c6febb69cfbdbf8234caec8cbd9163b6e070a07f77c9329",
+      "status": "verified",
+      "verified_rule_present": false
+    }
+  ],
+  "ownership": [],
+  "schema_version": 1,
+  "state_kind": "lifecycle_state"
+}

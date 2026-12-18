@@ -1,0 +1,8 @@
+{
+  "EdgeFirewall_management_eligibility": "PRESERVED",
+  "GuestFirewall_management_eligibility": "REMOVED",
+  "GuestFirewall_operational_iptables": "UNCHANGED",
+  "firewalls": "UNCHANGED",
+  "routing": "UNCHANGED",
+  "status": "B3_T1_ELIGIBILITY_CHANGED"
+}

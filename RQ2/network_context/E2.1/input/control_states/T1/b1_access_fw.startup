@@ -1,0 +1,13 @@
+#!/bin/sh
+# B1 isolated clone: traffic is permitted until managed rules are deployed.
+ip link set eth0 up
+ip addr add 10.30.30.2/30 dev eth0
+ip link set eth1 up
+ip addr add 10.30.10.1/24 dev eth1
+iptables -P FORWARD ACCEPT
+iptables -P INPUT ACCEPT
+iptables -P OUTPUT ACCEPT
+mkdir -p /etc/frr
+cp /etc/frr/daemons.lab /etc/frr/daemons 2>/dev/null || true
+cp /etc/frr/frr.conf.lab /etc/frr/frr.conf 2>/dev/null || true
+(/usr/lib/frr/frrinit.sh restart >/dev/null 2>&1) || (service frr restart >/dev/null 2>&1) || (/etc/init.d/frr restart >/dev/null 2>&1) || true

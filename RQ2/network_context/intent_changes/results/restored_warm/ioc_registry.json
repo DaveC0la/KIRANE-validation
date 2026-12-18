@@ -1,0 +1,33 @@
+{
+  "indicators": [
+    {
+      "ioc_id": "ioc-4b45b21906c6222b01a2ac8590cc3551dac7c70f9012a8db9bbf8454ab0fa4c4",
+      "origin_attribute": "source-ip-address",
+      "origin_entity": "MaliciousHost",
+      "type": "ip-src",
+      "value": "80.71.158.96"
+    },
+    {
+      "ioc_id": "ioc-977d5e9b5164a258deb71b131bfe4658f9fa2feb8f4c98fee93290b0b55815d0",
+      "origin_attribute": "destination-domain",
+      "origin_entity": "MaliciousWeb",
+      "type": "domain",
+      "value": "malware-c2.example"
+    },
+    {
+      "ioc_id": "ioc-be5397975fec585c97893f16021688c15cca5f817b1cccdd3ce49334a0cbcb56",
+      "origin_attribute": "user-agent",
+      "origin_entity": "MaliciousHost",
+      "type": "user-agent",
+      "value": "SilabRAT/1.0"
+    },
+    {
+      "ioc_id": "ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca",
+      "origin_attribute": "destination-ip-address",
+      "origin_entity": "MaliciousC2Server",
+      "type": "ip-dst",
+      "value": "80.71.158.10"
+    }
+  ],
+  "schema_version": 1
+}

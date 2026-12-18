@@ -1,0 +1,65 @@
+{
+  "bindings": [
+    {
+      "deployed_marker": "rq1_b2_01_wan_c2_ipport|EdgeFirewall|IpTables",
+      "device": "EdgeFirewall",
+      "nsf": "IpTables",
+      "rule_id": "51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1"
+    },
+    {
+      "deployed_marker": "rq1_b2_01_wan_c2_ipport|BranchFirewall|IpTables",
+      "device": "BranchFirewall",
+      "nsf": "IpTables",
+      "rule_id": "546e60afe8935db4dd93fb092fbd5a27d066a12f6d0a452a30658677e5059ece"
+    }
+  ],
+  "operations": [
+    {
+      "device": "EdgeFirewall",
+      "execution_result": "ok",
+      "job_id": "SIMULATED-add:51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1",
+      "kind": "add",
+      "nsf": "IpTables",
+      "operation_id": "add:51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1",
+      "rule_id": "51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1",
+      "status": "verified",
+      "verified_rule_present": true
+    },
+    {
+      "device": "BranchFirewall",
+      "execution_result": "ok",
+      "job_id": "SIMULATED-add:546e60afe8935db4dd93fb092fbd5a27d066a12f6d0a452a30658677e5059ece",
+      "kind": "add",
+      "nsf": "IpTables",
+      "operation_id": "add:546e60afe8935db4dd93fb092fbd5a27d066a12f6d0a452a30658677e5059ece",
+      "rule_id": "546e60afe8935db4dd93fb092fbd5a27d066a12f6d0a452a30658677e5059ece",
+      "status": "verified",
+      "verified_rule_present": true
+    },
+    {
+      "device": "EdgeFirewall",
+      "execution_result": "ok",
+      "job_id": "SIMULATED-remove:51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1",
+      "kind": "remove",
+      "nsf": "IpTables",
+      "operation_id": "remove:51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1",
+      "rule_id": "51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1",
+      "status": "verified",
+      "verified_rule_present": false
+    },
+    {
+      "device": "BranchFirewall",
+      "execution_result": "ok",
+      "job_id": "SIMULATED-remove:546e60afe8935db4dd93fb092fbd5a27d066a12f6d0a452a30658677e5059ece",
+      "kind": "remove",
+      "nsf": "IpTables",
+      "operation_id": "remove:546e60afe8935db4dd93fb092fbd5a27d066a12f6d0a452a30658677e5059ece",
+      "rule_id": "546e60afe8935db4dd93fb092fbd5a27d066a12f6d0a452a30658677e5059ece",
+      "status": "verified",
+      "verified_rule_present": false
+    }
+  ],
+  "ownership": [],
+  "schema_version": 1,
+  "state_kind": "lifecycle_state"
+}

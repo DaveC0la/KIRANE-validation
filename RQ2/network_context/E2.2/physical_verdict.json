@@ -1,0 +1,88 @@
+{
+  "P2_P3_state_byte_identical": true,
+  "baseline_final_configuration_match": {
+    "admin_fw.iptables-save": true,
+    "branch_fw.iptables-save": true,
+    "corp_fw.iptables-save": true,
+    "dc_fw.iptables-save": true,
+    "edge_fw.iptables-save": true,
+    "guest_fw.iptables-save": true
+  },
+  "final_owner_records": 0,
+  "historical_bindings": 2,
+  "operation_records": [
+    {
+      "device": "EdgeFirewall",
+      "execution_result": "ok",
+      "kind": "add",
+      "nsf": "IpTables",
+      "operation_id": "add:51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1",
+      "rule_id": "51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1",
+      "status": "verified",
+      "verified_rule_present": true
+    },
+    {
+      "device": "BranchFirewall",
+      "execution_result": "ok",
+      "kind": "add",
+      "nsf": "IpTables",
+      "operation_id": "add:546e60afe8935db4dd93fb092fbd5a27d066a12f6d0a452a30658677e5059ece",
+      "rule_id": "546e60afe8935db4dd93fb092fbd5a27d066a12f6d0a452a30658677e5059ece",
+      "status": "verified",
+      "verified_rule_present": true
+    },
+    {
+      "device": "EdgeFirewall",
+      "execution_result": "ok",
+      "kind": "remove",
+      "nsf": "IpTables",
+      "operation_id": "remove:51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1",
+      "rule_id": "51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1",
+      "status": "verified",
+      "verified_rule_present": false
+    },
+    {
+      "device": "BranchFirewall",
+      "execution_result": "ok",
+      "kind": "remove",
+      "nsf": "IpTables",
+      "operation_id": "remove:546e60afe8935db4dd93fb092fbd5a27d066a12f6d0a452a30658677e5059ece",
+      "rule_id": "546e60afe8935db4dd93fb092fbd5a27d066a12f6d0a452a30658677e5059ece",
+      "status": "verified",
+      "verified_rule_present": false
+    }
+  ],
+  "physical_checks": {
+    "P0": {
+      "passed": 11,
+      "source": "phases/baseline/phase_checks.json",
+      "total": 11
+    },
+    "P1": {
+      "passed": 16,
+      "source": "phases/T0/phase_checks.json",
+      "total": 16
+    },
+    "P2": {
+      "passed": 16,
+      "source": "phases/T1/phase_checks.json",
+      "total": 16
+    },
+    "P3": {
+      "passed": 16,
+      "source": "phases/T1_repeat/verdict.json",
+      "total": 16
+    },
+    "P4": {
+      "passed": 16,
+      "source": "phases/first_non_actionable/verdict.json",
+      "total": 16
+    },
+    "P5": {
+      "passed": 13,
+      "source": "phases/withdrawn/verdict.json",
+      "total": 13
+    }
+  },
+  "total_checks": 88
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "decayed": false,
+    "expiry_strikes": 0,
+    "seen_in_feed": true,
+    "status": "active",
+    "to_ids": false,
+    "type": "ip-dst",
+    "valid_until": null,
+    "value": "80.71.158.10"
+  }
+]

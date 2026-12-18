@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hspl-list xmlns="http://itrust6g-project.eu/hspl"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://itrust6g-project.eu/hspl hspl.xsd">
+
+    <!-- Inbound: attacker (subject) blocked from the published app.
+         ip/port -> EdgeFirewall (socket rule); user_agent + uri -> WAF (two L7 rules) -->
+    <hspl id="hspl_inbound_attacker">
+        <subject>MaliciousHost</subject>
+        <action>is not authorized to access</action>
+        <object>PublicWebApp</object>
+    </hspl>
+
+    <!-- Egress C2 block (expands to 5 per-zone HSPLs). ip/port -> each zone firewall. -->
+    <hspl id="hspl_c2_block">
+        <subject>Corporate_Users</subject>
+        <action>is not authorized to access</action>
+        <object>MaliciousC2Server</object>
+    </hspl>
+
+    <!-- Egress malicious-destination block. ip/port -> firewall; domain/hostname/url -> Squid
+         (the latter only once the egress proxy is inline — see note below). -->
+    <hspl id="hspl_malweb_block">
+        <subject>Corporate_Users</subject>
+        <action>is not authorized to access</action>
+        <object>MaliciousWeb</object>
+    </hspl>
+
+</hspl-list>

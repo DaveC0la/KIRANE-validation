@@ -1,0 +1,105 @@
+{
+    "hspl_inbound_attacker": [
+        [
+            "EdgeFirewall",
+            "DMZ_Frontend",
+            "WebApplicationFirewall"
+        ],
+        [
+            "EdgeFirewall",
+            "DMZ_Frontend",
+            "WebApplicationFirewall",
+            "PublicWebApp"
+        ]
+    ],
+    "hspl_c2_block_Guests": [
+        [
+            "GuestFirewall",
+            "Backbone",
+            "EgressProxy",
+            "Egress_Services",
+            "EdgeFirewall"
+        ]
+    ],
+    "hspl_c2_block_Finance": [
+        [
+            "CorpFirewall",
+            "Backbone",
+            "EgressProxy",
+            "Egress_Services",
+            "EdgeFirewall"
+        ]
+    ],
+    "hspl_c2_block_Employees": [
+        [
+            "CorpFirewall",
+            "Backbone",
+            "EgressProxy",
+            "Egress_Services",
+            "EdgeFirewall"
+        ]
+    ],
+    "hspl_c2_block_Devices": [
+        [
+            "GuestFirewall",
+            "Backbone",
+            "EgressProxy",
+            "Egress_Services",
+            "EdgeFirewall"
+        ]
+    ],
+    "hspl_c2_block_Branch_Users": [
+        [
+            "BranchFirewall",
+            "Branch_Egress",
+            "BranchProxy",
+            "WAN_Transit",
+            "EdgeFirewall"
+        ]
+    ],
+    "hspl_malweb_block_Branch_Users": [
+        [
+            "BranchFirewall",
+            "Branch_Egress",
+            "BranchProxy",
+            "WAN_Transit",
+            "EdgeFirewall"
+        ]
+    ],
+    "hspl_malweb_block_Devices": [
+        [
+            "GuestFirewall",
+            "Backbone",
+            "EgressProxy",
+            "Egress_Services",
+            "EdgeFirewall"
+        ]
+    ],
+    "hspl_malweb_block_Employees": [
+        [
+            "CorpFirewall",
+            "Backbone",
+            "EgressProxy",
+            "Egress_Services",
+            "EdgeFirewall"
+        ]
+    ],
+    "hspl_malweb_block_Finance": [
+        [
+            "CorpFirewall",
+            "Backbone",
+            "EgressProxy",
+            "Egress_Services",
+            "EdgeFirewall"
+        ]
+    ],
+    "hspl_malweb_block_Guests": [
+        [
+            "GuestFirewall",
+            "Backbone",
+            "EgressProxy",
+            "Egress_Services",
+            "EdgeFirewall"
+        ]
+    ]
+}

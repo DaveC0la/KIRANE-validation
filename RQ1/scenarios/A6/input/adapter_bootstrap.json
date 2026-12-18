@@ -1,0 +1,10 @@
+{
+  "catalogue_mapping": {
+    "required_action": "RejectActionCapability",
+    "specialized_capability": "HttpReqHdrUserAgentConditionCapability",
+    "squid_generic": "HttpReqHdrConditionCapability"
+  },
+  "native_frozen_implementation": false,
+  "source_model_extension": "A6UserAgentSubnet subclass of CustomSubnet for the five group members",
+  "squid_translation": "req_header User-Agent (POSIX regex, substring match)"
+}

@@ -1,0 +1,55 @@
+{
+  "case_id": "E2-B1-01",
+  "checks": {
+    "access_captures_completed": true,
+    "firewall_configurations_unchanged": true,
+    "guest_employee_isolation": true,
+    "guest_iot_isolation": true,
+    "icmp_allowed": true,
+    "near_match_absent_at_branch": true,
+    "near_match_accepted_c2": true,
+    "near_match_allowed": true,
+    "near_match_at_access_egress": true,
+    "near_match_at_access_ingress": true,
+    "near_match_at_c2": true,
+    "near_match_at_edge_wan": true,
+    "near_match_at_guest_ingress": true,
+    "owned_drop_counter_increased": true,
+    "owned_rule_still_installed": true,
+    "target_absent_at_access_egress": true,
+    "target_absent_at_branch": true,
+    "target_absent_at_c2": true,
+    "target_absent_at_edge": true,
+    "target_absent_at_edge_wan": true,
+    "target_absent_at_guest_egress": true,
+    "target_absent_at_guest_ingress": true,
+    "target_at_access_ingress": true,
+    "target_behavior": true
+  },
+  "checks_passed": 24,
+  "checks_total": 24,
+  "counter_after": {
+    "bytes": 600,
+    "packets": 10
+  },
+  "counter_before": {
+    "bytes": 300,
+    "packets": 5
+  },
+  "mode": "blocked",
+  "near_match": {
+    "elapsed": 0.011,
+    "outcome": "CONNECTED",
+    "port": 10214,
+    "response": "B3_OK_10214\n"
+  },
+  "pass": true,
+  "state": "T1",
+  "status": "B3_T1_BLOCKED_PASS",
+  "target": {
+    "error": "TimeoutError('timed out')",
+    "outcome": "FAILED",
+    "port": 10213
+  },
+  "utc": "2026-12-07T18:14:30.260084+00:00"
+}

@@ -1,0 +1,8 @@
+{
+    "rq1_a2_01_c2_ipport": [
+        [
+            "CorpFirewall",
+            "IpTables"
+        ]
+    ]
+}

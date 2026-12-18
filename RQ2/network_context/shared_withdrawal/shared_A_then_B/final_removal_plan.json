@@ -1,0 +1,8 @@
+[
+  {
+    "deployed_marker": "rq1_b2_01_wan_c2_ipport|BranchFirewall|IpTables",
+    "device": "BranchFirewall",
+    "nsf": "IpTables",
+    "rule_id": "546e60afe8935db4dd93fb092fbd5a27d066a12f6d0a452a30658677e5059ece"
+  }
+]

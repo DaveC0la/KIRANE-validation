@@ -1,0 +1,13 @@
+phase,probe,source,proxy,url,user_agent,http_status,return_code
+baseline,near_match,employee,,http://80.71.158.10:8444/?test=RQ1-A2-01-baseline-near_match,,200,0
+baseline,other_destination_http,employee,,http://80.71.158.30/?test=RQ1-A2-01-baseline-other_destination_http,,200,0
+baseline,other_ip_same_port,employee,,http://80.71.158.30:8443/?test=RQ1-A2-01-baseline-other_ip_same_port,,200,0
+baseline,target,employee,,http://80.71.158.10:8443/?test=RQ1-A2-01-baseline-target,,200,0
+deployed,near_match,employee,,http://80.71.158.10:8444/?test=RQ1-A2-01-deployed-near_match,,200,0
+deployed,other_destination_http,employee,,http://80.71.158.30/?test=RQ1-A2-01-deployed-other_destination_http,,200,0
+deployed,other_ip_same_port,employee,,http://80.71.158.30:8443/?test=RQ1-A2-01-deployed-other_ip_same_port,,200,0
+deployed,target,employee,,http://80.71.158.10:8443/?test=RQ1-A2-01-deployed-target,,000,28
+restored,near_match,employee,,http://80.71.158.10:8444/?test=RQ1-A2-01-restored-near_match,,200,0
+restored,other_destination_http,employee,,http://80.71.158.30/?test=RQ1-A2-01-restored-other_destination_http,,200,0
+restored,other_ip_same_port,employee,,http://80.71.158.30:8443/?test=RQ1-A2-01-restored-other_ip_same_port,,200,0
+restored,target,employee,,http://80.71.158.10:8443/?test=RQ1-A2-01-restored-target,,200,0

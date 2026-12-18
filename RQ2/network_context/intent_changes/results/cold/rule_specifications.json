@@ -1,0 +1,257 @@
+[
+    {
+        "hsplid": "hspl_inbound_attacker",
+        "device": "EdgeFirewall",
+        "nsf": "IpTables",
+        "capabilities": [
+            {
+                "capability": "IpDestinationAddressConditionCapability",
+                "detail": "172.16.20.10"
+            },
+            {
+                "capability": "IpProtocolTypeConditionCapability",
+                "detail": "http"
+            },
+            {
+                "capability": "IpSourceAddressConditionCapability",
+                "detail": "80.71.158.96/32"
+            },
+            {
+                "capability": "AppendRuleActionCapability",
+                "detail": "FORWARD"
+            },
+            {
+                "capability": "RejectActionCapability",
+                "detail": ""
+            },
+            {
+                "capability": "MatchActionCapability",
+                "detail": "conntrack"
+            },
+            {
+                "capability": "ConnTrackStateConditionCapability",
+                "detail": "NEW"
+            }
+        ]
+    },
+    {
+        "hsplid": "hspl_inbound_attacker",
+        "device": "WebApplicationFirewall",
+        "nsf": "ModSecurity",
+        "capabilities": [
+            {
+                "capability": "RejectActionCapability",
+                "detail": ""
+            },
+            {
+                "capability": "HttpReqHdrUserAgentConditionCapability",
+                "detail": "SilabRAT/1.0"
+            }
+        ]
+    },
+    {
+        "hsplid": "hspl_c2_block_Branch_Users",
+        "device": "BranchFirewall",
+        "nsf": "IpTables",
+        "capabilities": [
+            {
+                "capability": "DestinationPortConditionCapability",
+                "detail": "8443"
+            },
+            {
+                "capability": "IpDestinationAddressConditionCapability",
+                "detail": "80.71.158.10"
+            },
+            {
+                "capability": "IpSourceAddressConditionCapability",
+                "detail": "10.70.10.0/24"
+            },
+            {
+                "capability": "AppendRuleActionCapability",
+                "detail": "FORWARD"
+            },
+            {
+                "capability": "RejectActionCapability",
+                "detail": ""
+            },
+            {
+                "capability": "MatchActionCapability",
+                "detail": "conntrack"
+            },
+            {
+                "capability": "ConnTrackStateConditionCapability",
+                "detail": "NEW"
+            }
+        ]
+    },
+    {
+        "hsplid": "hspl_c2_block_Devices",
+        "device": "GuestFirewall",
+        "nsf": "IpTables",
+        "capabilities": [
+            {
+                "capability": "DestinationPortConditionCapability",
+                "detail": "8443"
+            },
+            {
+                "capability": "IpDestinationAddressConditionCapability",
+                "detail": "80.71.158.10"
+            },
+            {
+                "capability": "IpSourceAddressConditionCapability",
+                "detail": "10.30.20.0/24"
+            },
+            {
+                "capability": "AppendRuleActionCapability",
+                "detail": "FORWARD"
+            },
+            {
+                "capability": "RejectActionCapability",
+                "detail": ""
+            },
+            {
+                "capability": "MatchActionCapability",
+                "detail": "conntrack"
+            },
+            {
+                "capability": "ConnTrackStateConditionCapability",
+                "detail": "NEW"
+            }
+        ]
+    },
+    {
+        "hsplid": "hspl_c2_block_Employees",
+        "device": "CorpFirewall",
+        "nsf": "IpTables",
+        "capabilities": [
+            {
+                "capability": "DestinationPortConditionCapability",
+                "detail": "8443"
+            },
+            {
+                "capability": "IpDestinationAddressConditionCapability",
+                "detail": "80.71.158.10"
+            },
+            {
+                "capability": "IpSourceAddressConditionCapability",
+                "detail": "10.20.10.0/24"
+            },
+            {
+                "capability": "AppendRuleActionCapability",
+                "detail": "FORWARD"
+            },
+            {
+                "capability": "RejectActionCapability",
+                "detail": ""
+            },
+            {
+                "capability": "MatchActionCapability",
+                "detail": "conntrack"
+            },
+            {
+                "capability": "ConnTrackStateConditionCapability",
+                "detail": "NEW"
+            }
+        ]
+    },
+    {
+        "hsplid": "hspl_c2_block_Finance",
+        "device": "CorpFirewall",
+        "nsf": "IpTables",
+        "capabilities": [
+            {
+                "capability": "DestinationPortConditionCapability",
+                "detail": "8443"
+            },
+            {
+                "capability": "IpDestinationAddressConditionCapability",
+                "detail": "80.71.158.10"
+            },
+            {
+                "capability": "IpSourceAddressConditionCapability",
+                "detail": "10.20.20.0/24"
+            },
+            {
+                "capability": "AppendRuleActionCapability",
+                "detail": "FORWARD"
+            },
+            {
+                "capability": "RejectActionCapability",
+                "detail": ""
+            },
+            {
+                "capability": "MatchActionCapability",
+                "detail": "conntrack"
+            },
+            {
+                "capability": "ConnTrackStateConditionCapability",
+                "detail": "NEW"
+            }
+        ]
+    },
+    {
+        "hsplid": "hspl_c2_block_Guests",
+        "device": "GuestFirewall",
+        "nsf": "IpTables",
+        "capabilities": [
+            {
+                "capability": "DestinationPortConditionCapability",
+                "detail": "8443"
+            },
+            {
+                "capability": "IpDestinationAddressConditionCapability",
+                "detail": "80.71.158.10"
+            },
+            {
+                "capability": "IpSourceAddressConditionCapability",
+                "detail": "10.30.10.0/24"
+            },
+            {
+                "capability": "AppendRuleActionCapability",
+                "detail": "FORWARD"
+            },
+            {
+                "capability": "RejectActionCapability",
+                "detail": ""
+            },
+            {
+                "capability": "MatchActionCapability",
+                "detail": "conntrack"
+            },
+            {
+                "capability": "ConnTrackStateConditionCapability",
+                "detail": "NEW"
+            }
+        ]
+    },
+    {
+        "hsplid": "hspl_malweb_block_Branch_Users",
+        "device": "BranchProxy",
+        "nsf": "Squid",
+        "capabilities": [
+            {
+                "capability": "RejectActionCapability",
+                "detail": ""
+            },
+            {
+                "capability": "DestinationDomainConditionCapability",
+                "detail": "malware-c2.example"
+            }
+        ]
+    },
+    {
+        "hsplid": "hspl_malweb_block_Devices",
+        "device": "EgressProxy",
+        "nsf": "Squid",
+        "capabilities": [
+            {
+                "capability": "RejectActionCapability",
+                "detail": ""
+            },
+            {
+                "capability": "DestinationDomainConditionCapability",
+                "detail": "malware-c2.example"
+            }
+        ]
+    }
+]

@@ -1,0 +1,18 @@
+{
+  "degraded_intent": "rq1_c2_01_atomic_ip_socket",
+  "independent_intent": "rq2_e2_independent",
+  "prior_path": [
+    "EgressProxy",
+    "InspectionTransit",
+    "WebApplicationFirewall"
+  ],
+  "uncovered_path": [
+    "BypassWAF"
+  ],
+  "independent_pair": [
+    "IndependentProxy",
+    "Squid"
+  ],
+  "expected_rejected_update_exit": 2,
+  "explanation": "The original Squid path remains. A new WAF-only path to Internet cannot enforce the complete IP/socket predicate under nsf_cap_exclusions.json. The separate branch remains feasible. Rejection preserves the previous desired state, not a guarantee of current full coverage."
+}

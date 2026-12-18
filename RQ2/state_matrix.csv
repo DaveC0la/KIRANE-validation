@@ -1,0 +1,11 @@
+state,ioc_update,active_rules,additions,removals,verified_outcome
+L0,Baseline; no active IoCs,0,0,0,Baseline traffic decisions confirmed
+L1,Add SRC-A,1,1,0,Source IP blocked at Edge Firewall
+L2,Add UA,2,1,0,User-Agent blocked at WAF
+L3,Add DOM-A,4,2,0,Domain blocked at both proxies
+L4,Add DOM-B and SRC-B,4,0,0,Three rules shared by two IoCs; no duplicates
+L5,Withdraw DOM-A,4,0,0,Both proxy rules retained for DOM-B
+L6,Withdraw SRC-A and UA; add CNC-A,4,1,1,Source-IP rule retained; WAF removed; CNC-A installed
+L7,Withdraw DOM-B,2,0,2,Both proxy rules removed
+L8,Reconcile unchanged state twice,2,0,0,Both rules retained; no changes
+L9,Withdraw SRC-B and CNC-A,0,0,2,Last firewall rules removed; L0 baseline restored

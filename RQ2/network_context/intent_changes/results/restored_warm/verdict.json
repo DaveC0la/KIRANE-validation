@@ -1,0 +1,12 @@
+{
+  "exit_code": 0,
+  "outputs_present": {
+    "intermediate_paths.json": true,
+    "intermediate_rules.json": true,
+    "ioc_registry.json": true,
+    "output_paths.json": true,
+    "rule_ownership.json": true
+  },
+  "pass": true,
+  "rules": 9
+}

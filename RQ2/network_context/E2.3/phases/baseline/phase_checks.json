@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "all_firewalls_unchanged": true,
+    "both_connections_accepted_by_c2": true,
+    "guest_employee_isolation_preserved": true,
+    "guest_iot_isolation_preserved": true,
+    "icmp_to_c2_preserved": true,
+    "near_match_connection_allowed": true,
+    "near_match_syn_absent_at_branch_firewall": true,
+    "near_match_syn_at_c2_after_nat": true,
+    "near_match_syn_at_edge_firewall": true,
+    "near_match_syn_at_guest_firewall": true,
+    "owned_rules_absent": true,
+    "target_connection_allowed": true,
+    "target_syn_absent_at_branch_firewall": true,
+    "target_syn_at_c2_after_nat": true,
+    "target_syn_at_edge_firewall": true,
+    "target_syn_at_guest_firewall": true
+  },
+  "physical_deployment": false,
+  "scope": "fresh physical baseline after logical validation; no new refinement performed in physical workspace"
+}

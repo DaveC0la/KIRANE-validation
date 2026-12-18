@@ -1,0 +1,13 @@
+1796666608.873182 eth3  In  IP 10.30.10.10.48302 > 80.71.158.10.10214: Flags [S], seq 2125596036, win 64240, options [mss 1460,sackOK,TS val 2025986883 ecr 0,nop,wscale 7], length 0
+1796666608.873327 eth0  Out IP 203.0.113.2.48302 > 80.71.158.10.10214: Flags [S], seq 2125596036, win 64240, options [mss 1460,sackOK,TS val 2025986883 ecr 0,nop,wscale 7], length 0
+1796666608.876633 eth3  In  IP 10.30.10.10.48302 > 80.71.158.10.10214: Flags [.], ack 3576283180, win 502, options [nop,nop,TS val 2025986887 ecr 1099572152], length 0
+1796666608.876649 eth0  Out IP 203.0.113.2.48302 > 80.71.158.10.10214: Flags [.], ack 3576283180, win 502, options [nop,nop,TS val 2025986887 ecr 1099572152], length 0
+1796666608.876816 eth3  In  IP 10.30.10.10.48302 > 80.71.158.10.10214: Flags [P.], seq 0:15, ack 1, win 502, options [nop,nop,TS val 2025986887 ecr 1099572152], length 15
+1796666608.876831 eth0  Out IP 203.0.113.2.48302 > 80.71.158.10.10214: Flags [P.], seq 0:15, ack 1, win 502, options [nop,nop,TS val 2025986887 ecr 1099572152], length 15
+1796666608.881248 eth3  In  IP 10.30.10.10.48302 > 80.71.158.10.10214: Flags [.], ack 13, win 502, options [nop,nop,TS val 2025986891 ecr 1099572157], length 0
+1796666608.881304 eth0  Out IP 203.0.113.2.48302 > 80.71.158.10.10214: Flags [.], ack 13, win 502, options [nop,nop,TS val 2025986891 ecr 1099572157], length 0
+1796666608.881849 eth3  In  IP 10.30.10.10.48302 > 80.71.158.10.10214: Flags [F.], seq 15, ack 13, win 502, options [nop,nop,TS val 2025986892 ecr 1099572157], length 0
+1796666608.881866 eth0  Out IP 203.0.113.2.48302 > 80.71.158.10.10214: Flags [F.], seq 15, ack 13, win 502, options [nop,nop,TS val 2025986892 ecr 1099572157], length 0
+1796666608.882264 eth3  In  IP 10.30.10.10.48302 > 80.71.158.10.10214: Flags [.], ack 14, win 502, options [nop,nop,TS val 2025986892 ecr 1099572157], length 0
+1796666608.882279 eth0  Out IP 203.0.113.2.48302 > 80.71.158.10.10214: Flags [.], ack 14, win 502, options [nop,nop,TS val 2025986892 ecr 1099572157], length 0
+

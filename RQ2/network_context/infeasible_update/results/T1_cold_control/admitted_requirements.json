@@ -1,0 +1,48 @@
+{
+  "hspl": [
+    {
+      "id": "rq2_e2_independent",
+      "subject": "GuestHost",
+      "action": "is not authorized to access",
+      "object": "IndependentServer",
+      "needs_configuration": "TRUE"
+    }
+  ],
+  "reqcapability": [
+    {
+      "capability": "RejectActionCapability",
+      "detail": "",
+      "hsplid": "rq2_e2_independent",
+      "origin-entity": "",
+      "origin-attribute": ""
+    },
+    {
+      "capability": "AppendRuleActionCapability",
+      "detail": "FORWARD",
+      "hsplid": "rq2_e2_independent",
+      "origin-entity": "",
+      "origin-attribute": ""
+    },
+    {
+      "capability": "IpDestinationAddressConditionCapability",
+      "detail": "80.71.159.10",
+      "hsplid": "rq2_e2_independent",
+      "origin-entity": "IndependentServer",
+      "origin-attribute": "destination-ip-address"
+    },
+    {
+      "capability": "DestinationPortConditionCapability",
+      "detail": "10213",
+      "hsplid": "rq2_e2_independent",
+      "origin-entity": "IndependentServer",
+      "origin-attribute": "destination-port"
+    },
+    {
+      "capability": "IpSourceAddressConditionCapability",
+      "detail": "10.30.10.10",
+      "hsplid": "rq2_e2_independent",
+      "origin-entity": "GuestHost",
+      "origin-attribute": "source-ip-address"
+    }
+  ]
+}

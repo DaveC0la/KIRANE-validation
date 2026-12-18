@@ -1,0 +1,9 @@
+PING 80.71.158.10 (80.71.158.10) 56(84) bytes of data.
+64 bytes from 80.71.158.10: icmp_seq=1 ttl=59 time=3.50 ms
+64 bytes from 80.71.158.10: icmp_seq=2 ttl=59 time=4.72 ms
+
+--- 80.71.158.10 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 999ms
+rtt min/avg/max/mdev = 3.495/4.109/4.724/0.614 ms
+
+STDERR:

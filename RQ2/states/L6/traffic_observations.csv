@@ -1,0 +1,17 @@
+probe,source,http_status,return_code,target_url
+traffic_P1_S1_retained,mal_user,000,28,http://www.acme-corp.example/?rq2=RQ2_S6_efaee63e8f57_P1
+traffic_P2_U_withdrawn,benign_web,200,0,http://www.acme-corp.example/?rq2=RQ2_S6_efaee63e8f57_P2
+traffic_P3_U_control,benign_web,200,0,http://www.acme-corp.example/?rq2=RQ2_S6_efaee63e8f57_P3
+traffic_U_first_strike_denied,benign_web,403,0,http://www.acme-corp.example/?rq2=RQ2_S6_U_STRIKE1_090a83b83e
+traffic_benign_branch_user,branch_user,200,0,http://allowed.utilities.com/index.html?rq2=RQ2_S6_efaee63e8f57_branch_user
+traffic_benign_employee,employee,200,0,http://allowed.utilities.com/index.html?rq2=RQ2_S6_efaee63e8f57_employee
+traffic_benign_finance,finance,200,0,http://allowed.utilities.com/index.html?rq2=RQ2_S6_efaee63e8f57_finance
+traffic_benign_guest_host,guest_host,200,0,http://allowed.utilities.com/index.html?rq2=RQ2_S6_efaee63e8f57_guest_host
+traffic_benign_iot_device,iot_device,200,0,http://allowed.utilities.com/index.html?rq2=RQ2_S6_efaee63e8f57_iot_device
+traffic_domain_branch_user,branch_user,403,0,http://malware-c2.example/index.html?rq2=RQ2_S6_efaee63e8f57_branch_user
+traffic_domain_employee,employee,403,0,http://malware-c2.example/index.html?rq2=RQ2_S6_efaee63e8f57_employee
+traffic_domain_finance,finance,403,0,http://malware-c2.example/index.html?rq2=RQ2_S6_efaee63e8f57_finance
+traffic_domain_guest_host,guest_host,403,0,http://malware-c2.example/index.html?rq2=RQ2_S6_efaee63e8f57_guest_host
+traffic_domain_iot_device,iot_device,403,0,http://malware-c2.example/index.html?rq2=RQ2_S6_efaee63e8f57_iot_device
+traffic_source_A_retired_edge_retained,mal_user,000,28,http://www.acme-corp.example/?rq2=NOVELTY_S6_SOURCE2
+traffic_source_A_strike1_edge_retained,mal_user,000,28,http://www.acme-corp.example/?rq2=NOVELTY_S6_SOURCE1

@@ -1,0 +1,47 @@
+{
+  "case_id": "RQ1-C2-01",
+  "control": {
+    "expected": "SUCCESS_WITH_EGRESS_PROXY_SQUID",
+    "required_conditions": [
+      "DestinationPortConditionCapability",
+      "IpDestinationAddressConditionCapability",
+      "IpSourceAddressConditionCapability"
+    ]
+  },
+  "deployment": "FORBIDDEN",
+  "destination_port": "10213",
+  "frozen_before_engine": true,
+  "negative": {
+    "expected": "EXPLICIT_NO_FEASIBLE_ATOMIC_BUNDLE_PLACEMENT",
+    "individual_capabilities_available": true,
+    "joint_capabilities_available": false,
+    "note": "IpSource and IpDestination on ModSecurity excluded by frozen engine configuration.",
+    "on_path_pair_support": {
+      "EgressProxy/Squid": [
+        "DestinationPortConditionCapability",
+        "IpDestinationAddressConditionCapability",
+        "IpSourceAddressConditionCapability"
+      ],
+      "WebApplicationFirewall/ModSecurity": [
+        "DestinationPortConditionCapability",
+        "SourcePortConditionCapability"
+      ]
+    },
+    "required_conditions": [
+      "DestinationPortConditionCapability",
+      "IpDestinationAddressConditionCapability",
+      "IpSourceAddressConditionCapability",
+      "SourcePortConditionCapability"
+    ]
+  },
+  "path": [
+    "Guests",
+    "EgressProxy",
+    "InspectionTransit",
+    "WebApplicationFirewall",
+    "Internet"
+  ],
+  "scope": "Synthetic model-based negative feasibility; no physical topology claim",
+  "source_port": "54321",
+  "status": "C2_INDEPENDENT_ORACLE_FROZEN"
+}

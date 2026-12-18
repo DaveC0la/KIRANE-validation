@@ -1,0 +1,23 @@
+{
+  "devices": {
+    "AdminFirewall": "admin_fw",
+    "BranchFirewall": "branch_fw",
+    "BranchProxy": "branch_proxy",
+    "CorpFirewall": "corp_fw",
+    "DcFirewall": "dc_fw",
+    "EdgeFirewall": "edge_fw",
+    "EgressProxy": "egress_proxy",
+    "GuestFirewall": "guest_fw",
+    "WebApplicationFirewall": "waf"
+  },
+  "enforcement_destinations": {
+    "EdgeFirewall": {
+      "172.16.20.10": "172.16.10.2"
+    }
+  },
+  "nsf_type": {
+    "IpTables": "iptables",
+    "ModSecurity": "waf",
+    "Squid": "squid"
+  }
+}

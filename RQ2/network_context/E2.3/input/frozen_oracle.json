@@ -1,0 +1,111 @@
+{
+  "baseline_checks": {
+    "all_firewalls_unchanged": true,
+    "both_connections_accepted_by_c2": true,
+    "guest_employee_isolation_preserved": true,
+    "guest_iot_isolation_preserved": true,
+    "icmp_to_c2_preserved": true,
+    "near_match_connection_allowed": true,
+    "near_match_syn_absent_at_branch_firewall": true,
+    "near_match_syn_at_c2_after_nat": true,
+    "near_match_syn_at_edge_firewall": true,
+    "near_match_syn_at_guest_firewall": true,
+    "owned_rules_absent": true,
+    "target_connection_allowed": true,
+    "target_syn_absent_at_branch_firewall": true,
+    "target_syn_at_c2_after_nat": true,
+    "target_syn_at_edge_firewall": true,
+    "target_syn_at_guest_firewall": true
+  },
+  "candidate_pairs": {
+    "T0": [
+      [
+        "GuestFirewall",
+        "IpTables"
+      ],
+      [
+        "EdgeFirewall",
+        "IpTables"
+      ]
+    ],
+    "T1": [
+      [
+        "EdgeFirewall",
+        "IpTables"
+      ]
+    ]
+  },
+  "case_id": "RQ1-B3-01",
+  "created_utc": "2026-12-07T15:41:48.802233+00:00",
+  "destination_ip": "80.71.158.10",
+  "destination_tcp_port": 10213,
+  "engine_executed": false,
+  "evidence_sha256": {
+    "b3_hspl.xml": "d84bb796adec20e55642444062e40eedae37f283c9cd6d3febaa5562cc49e08a",
+    "control_states/T0/apply-rules.ps1": "8261c58b11a7ae16d754ca18300dde9c1dfa1be8b0f6d6c4a9d86381c5378b20",
+    "control_states/T1/apply-rules.ps1": "409005274c7e999502d41321024545d4417f14e79f30b57b45fe01a31ab9776f",
+    "engine_inputs/T0/custom_templates.yaml": "982c4ae78cf921744af4ab5e1cd26e969328cd4a10b189ae36a46c96e193fada",
+    "engine_inputs/T1/custom_templates.yaml": "d4e763fec2afd211e59027e9befaddc0706d03a6a83df550356936bb4401f37a",
+    "offline_static_check.json": "d84c1ace8618fba5d60698c9ad24b62fa227efe1f16fabd623df9a19fccc3b4b",
+    "physical/evidence/b3_physical_baseline/after/admin_fw.iptables-save": "b143a9160efde95a8c7c836b04a40abd7628dba050ab2bf56e08edcc409075f8",
+    "physical/evidence/b3_physical_baseline/after/branch_fw.iptables-save": "f049f0f2671d6b4f3ef9a69368065353bb9203077fd431e804c6466bbffd4844",
+    "physical/evidence/b3_physical_baseline/after/corp_fw.iptables-save": "fa5f7e80389ce216050aaad06dc54446bbf884a1fe2308b428824b511be320a6",
+    "physical/evidence/b3_physical_baseline/after/dc_fw.iptables-save": "741ac93d8a3bb9af9d919f987044e77cf20209e6b62a4bae8892d8b7d8c75541",
+    "physical/evidence/b3_physical_baseline/after/edge_fw.iptables-save": "38fe73b3996e9265f644ff93952c24c8b9113ef72ed23522dc46ac45ecb03fe3",
+    "physical/evidence/b3_physical_baseline/after/guest_fw.iptables-save": "36ce579401672a91feb3bb08274f7e342350ff5711ee2127107efbbae83b1db7",
+    "physical/evidence/b3_physical_baseline/attempt.json": "80c49b693fd4b8fa2198913ca01d094f68b6df517b5cca1775a193d91b0bf861",
+    "physical/evidence/b3_physical_baseline/baseline_verdict.json": "eff5908f210cc0b2c941025b97aea22f841c6e548e5686c8c4d6f56032f05799",
+    "physical/evidence/b3_physical_baseline/before/admin_fw.iptables-save": "0764593a5e24cac2172501d87fe8522398b26ffa61554df3074e032d6b53facb",
+    "physical/evidence/b3_physical_baseline/before/branch_fw.iptables-save": "7e3c01ad5ad88f7ad6e49348abfc0c0c1ec2e94b0883ce65a2cbb57ada931240",
+    "physical/evidence/b3_physical_baseline/before/corp_fw.iptables-save": "7c28b07990131f136b8fa331359213601d35f21112a72693f006996beddb84ca",
+    "physical/evidence/b3_physical_baseline/before/dc_fw.iptables-save": "7c982221263278eea6cca36f28cd37ee5dad23dc23baa1863de6303d0551e650",
+    "physical/evidence/b3_physical_baseline/before/edge_fw.iptables-save": "23ffee8624d78043bf6f4ddf2b0e0c857342d8e5bae6fa69bb3a4cac8f7fa30e",
+    "physical/evidence/b3_physical_baseline/before/guest_fw.iptables-save": "2e5a69e2fea922f00bcf6bcfbea55eedea4ef6e9d6d18e7fc34af20d748b1861",
+    "physical/evidence/b3_physical_baseline/preflight.json": "6af41d5243e7fe3927b3c7fb9aeea3b3923fb7ab3b7d7d1d39af361698f637f9",
+    "physical/evidence/b3_physical_baseline/startup/capture_probe.json": "326b0bb14a4e1f9035d9b7bba9c241dbe5dee2c87b51f1e64f96d42357703a1b",
+    "physical/evidence/b3_physical_baseline/startup/listener_probe.json": "d67a49d77fa4422429ea6111c86974c1d494903be2e62ac4bd20e6bc57e715f5",
+    "physical/evidence/b3_physical_baseline/traffic/branch_eth1.stderr.txt": "c6610559fc58b724b4264d6cb3cd372ed9aa58d2a1e57104cc2df4c3ff0ec20e",
+    "physical/evidence/b3_physical_baseline/traffic/branch_eth1.stdout.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "physical/evidence/b3_physical_baseline/traffic/c2_eth0.stderr.txt": "bb8dc83a28299359ba20ba9395bb5e1277c38e90174f154c4d6b485cd66dac77",
+    "physical/evidence/b3_physical_baseline/traffic/c2_eth0.stdout.txt": "49f82190b6fc14739b06264282cd5358d19c86485533ce02fd2327c239a57f88",
+    "physical/evidence/b3_physical_baseline/traffic/client_10213.txt": "1d58103e7bc24333a4479d5b0a5704357474373834a12430059b52836f02f2f4",
+    "physical/evidence/b3_physical_baseline/traffic/client_10214.txt": "44560fcda20f74dc5eda3ef88b131c70cce6321afd7c136f7398e1f5414e8a32",
+    "physical/evidence/b3_physical_baseline/traffic/edge_any.stderr.txt": "2f9857a852b64127c317db41eb1451b4dd34957e1110fdd58192fc17861d8720",
+    "physical/evidence/b3_physical_baseline/traffic/edge_any.stdout.txt": "4644a3a44fb2cf10233bdfcf1c2dfa16092b89f928e801bdaa482f38c350b590",
+    "physical/evidence/b3_physical_baseline/traffic/guest_eth2.stderr.txt": "49e85b017dda4bdbd18c208d06294f308af52c8156b71589788d95bd9c5e288d",
+    "physical/evidence/b3_physical_baseline/traffic/guest_eth2.stdout.txt": "ced080878b44393bf361e49dd0bbf52d81e1e5fa4c79bc858654c601d84788fb",
+    "physical/evidence/b3_physical_baseline/traffic/listener.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "physical/evidence/b3_physical_baseline/traffic/listener.stdout.txt": "d1314cbeab8accc3eaf7637046e2fcf9764519a74f741bab27618d6bb9a41333",
+    "physical/evidence/b3_physical_baseline/traffic/ping_c2.txt": "597b8df7ea040a10b89ff33f2ea18bb469e0a6ce3fa7421b40f43e06c81dc894",
+    "physical/evidence/b3_physical_baseline/traffic/ping_employee.txt": "8ac810c7a748f68ad40f3fb0f7b19b2584edb388975c248c8fe4d0491f5f3597",
+    "physical/evidence/b3_physical_baseline/traffic/ping_iot.txt": "1f9c6261cdb28314de11f768f49e0cd82345c90c0a88d05000f4fc8999158855"
+  },
+  "expected_pairs": {
+    "T0": [
+      [
+        "GuestFirewall",
+        "IpTables"
+      ]
+    ],
+    "T1": [
+      [
+        "EdgeFirewall",
+        "IpTables"
+      ]
+    ]
+  },
+  "frozen_before_refinement": true,
+  "frozen_before_revised_refinement": true,
+  "minimum_pairs": {
+    "T0": 1,
+    "T1": 1
+  },
+  "near_match_tcp_port": 10214,
+  "only_change": "GuestFirewall no longer eligible for NEW managed rule placement in T1",
+  "physical_path": "GuestFirewall then EdgeFirewall; BranchFirewall off-path",
+  "revision": "DIRECT_TCP_ACTIVE_PATH_V2",
+  "rules_deployed": false,
+  "same_source_destination_intent_and_network": true,
+  "source_ip": "10.30.10.10",
+  "status": "B3_INDEPENDENT_ORACLE_FROZEN"
+}

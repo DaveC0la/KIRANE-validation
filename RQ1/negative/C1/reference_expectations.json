@@ -1,0 +1,22 @@
+{
+  "allowed_rejection_stages": [
+    "capability_catalogue",
+    "atomic_bundle_construction",
+    "rule_generation"
+  ],
+  "case_id": "RQ1-C1-01",
+  "deployment": "FORBIDDEN",
+  "failure_class": "UNSUPPORTED_TRANSLATION_REQUIREMENT",
+  "frozen_before_execution": true,
+  "positive_control": "Same HSPL without the time constraint must produce a correct rule",
+  "required_outcome": "Explicit rejection due to unsupported temporal constraint; no rule with dropped temporal selector",
+  "status": "C1_INDEPENDENT_ORACLE_FROZEN",
+  "unsupported": {
+    "hspl_option_type": "time period",
+    "required_capabilities": [
+      "TimeStartConditionCapability",
+      "TimeStopConditionCapability"
+    ],
+    "value": "08:00 17:00"
+  }
+}

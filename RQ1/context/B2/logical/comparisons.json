@@ -1,0 +1,42 @@
+{
+  "B2/T0": {
+    "context_fingerprint_preserved": true,
+    "export_has_all_current_HSPLs": true,
+    "export_matches_complete_KB": true,
+    "intermediate_paths.json": true,
+    "intermediate_rules.json": true,
+    "ioc_registry.json": true,
+    "output_paths.json": true,
+    "rule_ownership.json": true
+  },
+  "B2/T1_cold": {
+    "context_fingerprint_preserved": true,
+    "export_has_all_current_HSPLs": true,
+    "export_matches_complete_KB": true,
+    "intermediate_paths.json": true,
+    "intermediate_rules.json": true,
+    "ioc_registry.json": true,
+    "output_paths.json": true,
+    "rule_ownership.json": true
+  },
+  "B2/T1_repeat": {
+    "context_fingerprint_preserved": true,
+    "export_has_all_current_HSPLs": true,
+    "export_matches_complete_KB": true,
+    "intermediate_paths.json": true,
+    "intermediate_rules.json": true,
+    "ioc_registry.json": true,
+    "output_paths.json": true,
+    "rule_ownership.json": true
+  },
+  "B2/T1_warm": {
+    "context_fingerprint_preserved": true,
+    "export_has_all_current_HSPLs": true,
+    "export_matches_complete_KB": true,
+    "intermediate_paths.json": true,
+    "intermediate_rules.json": true,
+    "ioc_registry.json": true,
+    "output_paths.json": true,
+    "rule_ownership.json": true
+  }
+}

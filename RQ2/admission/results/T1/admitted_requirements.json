@@ -1,0 +1,48 @@
+{
+  "hspl": [
+    {
+      "id": "rq1_c2_01_atomic_ip_socket",
+      "subject": "GuestHost",
+      "action": "is not authorized to access",
+      "object": "MaliciousC2Server",
+      "needs_configuration": "TRUE"
+    }
+  ],
+  "reqcapability": [
+    {
+      "capability": "RejectActionCapability",
+      "detail": "",
+      "hsplid": "rq1_c2_01_atomic_ip_socket",
+      "origin-entity": "",
+      "origin-attribute": ""
+    },
+    {
+      "capability": "AppendRuleActionCapability",
+      "detail": "FORWARD",
+      "hsplid": "rq1_c2_01_atomic_ip_socket",
+      "origin-entity": "",
+      "origin-attribute": ""
+    },
+    {
+      "capability": "IpDestinationAddressConditionCapability",
+      "detail": "80.71.158.10",
+      "hsplid": "rq1_c2_01_atomic_ip_socket",
+      "origin-entity": "MaliciousC2Server",
+      "origin-attribute": "destination-ip-address"
+    },
+    {
+      "capability": "DestinationPortConditionCapability",
+      "detail": "10213",
+      "hsplid": "rq1_c2_01_atomic_ip_socket",
+      "origin-entity": "MaliciousC2Server",
+      "origin-attribute": "destination-port"
+    },
+    {
+      "capability": "IpSourceAddressConditionCapability",
+      "detail": "10.30.10.10",
+      "hsplid": "rq1_c2_01_atomic_ip_socket",
+      "origin-entity": "GuestHost",
+      "origin-attribute": "source-ip-address"
+    }
+  ]
+}

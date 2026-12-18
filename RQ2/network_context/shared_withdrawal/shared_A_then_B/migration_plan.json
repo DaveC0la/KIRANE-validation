@@ -1,0 +1,20 @@
+{
+  "delta": {
+    "add": [
+      "546e60afe8935db4dd93fb092fbd5a27d066a12f6d0a452a30658677e5059ece"
+    ],
+    "ownership_changed": [],
+    "remove": [
+      "51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1"
+    ],
+    "retain": []
+  },
+  "removals": [
+    {
+      "deployed_marker": "rq1_b2_01_wan_c2_ipport|EdgeFirewall|IpTables",
+      "device": "EdgeFirewall",
+      "nsf": "IpTables",
+      "rule_id": "51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1"
+    }
+  ]
+}

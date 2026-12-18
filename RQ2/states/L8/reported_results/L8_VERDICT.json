@@ -1,0 +1,10 @@
+{
+  "active_effective_rules": 2,
+  "baseline_preserved": true,
+  "device_rules_unchanged": true,
+  "pass": true,
+  "state": "S8",
+  "state_file_byte_identical_to_S7": true,
+  "unchanged_snapshots_reprocessed": 2,
+  "unnecessary_operations": 0
+}

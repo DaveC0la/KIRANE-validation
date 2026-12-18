@@ -1,0 +1,18 @@
+{
+  "args": [
+    "kathara",
+    "exec",
+    "employee",
+    "--",
+    "nc",
+    "-vz",
+    "-w",
+    "5",
+    "80.71.158.20",
+    "8443"
+  ],
+  "duration_s": 3.329423532,
+  "rc": 0,
+  "stderr": "Connection to 80.71.158.20 8443 port [tcp/*] succeeded!\n",
+  "stdout": ""
+}

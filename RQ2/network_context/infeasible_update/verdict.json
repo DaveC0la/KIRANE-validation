@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "T1_all_previous_state_files_unchanged": true,
+    "T1_explicit_rejected_update_not_current_coverage": true,
+    "T1_no_retained_snapshot_delta": true,
+    "T1_old_path_and_new_uncovered_path": true,
+    "T1_repeat_all_previous_state_files_unchanged": true,
+    "T1_repeat_explicit_rejected_update_not_current_coverage": true,
+    "T1_repeat_no_retained_snapshot_delta": true,
+    "T1_repeat_old_path_and_new_uncovered_path": true,
+    "baseline_no_rejection": true,
+    "baseline_rules_match_oracle": true,
+    "baseline_two_independent_owners": true,
+    "cold_control_independent_rule_feasible": true,
+    "cold_control_only_infeasible_intent_rejected": true,
+    "restored_context_rules_owners_and_pairs": true,
+    "restored_context_success": true
+  },
+  "passed": true
+}

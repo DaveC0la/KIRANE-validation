@@ -1,0 +1,24 @@
+{
+  "shared_A_then_B": {
+    "final_target": "BranchFirewall",
+    "migration_adds": 1,
+    "migration_removes": 1,
+    "passed": true,
+    "physical_deployment": false,
+    "repeat_operations": 0,
+    "shared_owner_fixture": true,
+    "simulated_adds": 2,
+    "simulated_removes": 2
+  },
+  "shared_B_then_A": {
+    "final_target": "BranchFirewall",
+    "migration_adds": 1,
+    "migration_removes": 1,
+    "passed": true,
+    "physical_deployment": false,
+    "repeat_operations": 0,
+    "shared_owner_fixture": true,
+    "simulated_adds": 2,
+    "simulated_removes": 2
+  }
+}

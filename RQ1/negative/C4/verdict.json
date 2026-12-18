@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "only_expected_rejection": true,
+    "rules_match_c2_control": true,
+    "owners_match": true,
+    "selected_pairs_match": true,
+    "cache_contains_only_feasible": true,
+    "rejected_path_not_cached": true
+  },
+  "passed": true
+}

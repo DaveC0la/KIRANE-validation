@@ -1,0 +1,5 @@
+172.16.20.1 - - [26/Oct/2026:11:50:06 +0000] "GET /?rq1_a1=target&phase=baseline HTTP/1.1" 200 327 "-" "curl/7.88.1"
+172.16.20.1 - - [26/Oct/2026:11:50:08 +0000] "GET /?rq1_a1=control&phase=baseline HTTP/1.1" 200 326 "-" "curl/7.88.1"
+172.16.20.1 - - [26/Oct/2026:12:07:03 +0000] "GET /?rq1_a1=control&phase=deployed HTTP/1.1" 200 327 "-" "curl/7.88.1"
+172.16.20.1 - - [26/Oct/2026:12:14:40 +0000] "GET /?rq1_a1=target&phase=reset HTTP/1.1" 200 327 "-" "curl/7.88.1"
+172.16.20.1 - - [26/Oct/2026:12:14:43 +0000] "GET /?rq1_a1=control&phase=reset HTTP/1.1" 200 327 "-" "curl/7.88.1"

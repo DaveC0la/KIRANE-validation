@@ -1,0 +1,14 @@
+[
+  {
+    "decayed": false,
+    "expiry_strikes": 2,
+    "fixture_owner_family": "A",
+    "seen_in_feed": true,
+    "snapshot_id": "NOVELTY-S5-OWNER-A-OBS-02",
+    "status": "ownership_withdrawn",
+    "to_ids": false,
+    "type": "domain",
+    "value": "malware-c2.example",
+    "withdrawal_signal": "to_ids=0"
+  }
+]

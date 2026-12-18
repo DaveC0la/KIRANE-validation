@@ -1,0 +1,13 @@
+{
+  "intent_id": "rq1_c2_01_atomic_ip_socket",
+  "admitted_ioc_id": "ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca",
+  "rejected_ioc_id": "ioc-605cd594f38c6521314f856f52950df504296d29d0308cc8b2a86c10d1bd4c64",
+  "expected_pair": [
+    "EgressProxy",
+    "Squid"
+  ],
+  "reason": "The existing C2 IP/socket predicate is feasible at the proxy. The new User-Agent predicate requires an in-scope L7 control; c2-proxy and c2-waf have no binding in the unchanged scope configuration. No eligible allocation exists.",
+  "expected_add": 0,
+  "expected_remove": 0,
+  "expected_owner_changes": 0
+}

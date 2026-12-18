@@ -1,0 +1,12 @@
+[
+  {
+    "event": "REQUIREMENT_REJECTED",
+    "details": {
+      "intent_id": "rq1_c2_01_atomic_ip_socket",
+      "ioc_ids": [
+        "ioc-605cd594f38c6521314f856f52950df504296d29d0308cc8b2a86c10d1bd4c64"
+      ],
+      "reason": "No complete eligible allocation in original intent scope"
+    }
+  }
+]

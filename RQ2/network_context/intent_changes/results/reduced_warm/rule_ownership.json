@@ -1,0 +1,294 @@
+{
+  "rules": [
+    {
+      "owners": [
+        {
+          "bundle_id": "hspl_inbound_attacker:ioc-4b45b21906c6222b01a2ac8590cc3551dac7c70f9012a8db9bbf8454ab0fa4c4",
+          "hsplid": "hspl_inbound_attacker",
+          "ioc_id": "ioc-4b45b21906c6222b01a2ac8590cc3551dac7c70f9012a8db9bbf8454ab0fa4c4"
+        }
+      ],
+      "rule": {
+        "capabilities": [
+          {
+            "capability": "AppendRuleActionCapability",
+            "detail": "FORWARD"
+          },
+          {
+            "capability": "ConnTrackStateConditionCapability",
+            "detail": "NEW"
+          },
+          {
+            "capability": "IpDestinationAddressConditionCapability",
+            "detail": "172.16.20.10"
+          },
+          {
+            "capability": "IpProtocolTypeConditionCapability",
+            "detail": "http"
+          },
+          {
+            "capability": "IpSourceAddressConditionCapability",
+            "detail": "80.71.158.96/32"
+          },
+          {
+            "capability": "MatchActionCapability",
+            "detail": "conntrack"
+          },
+          {
+            "capability": "RejectActionCapability",
+            "detail": ""
+          }
+        ],
+        "device": "EdgeFirewall",
+        "nsf": "IpTables"
+      },
+      "rule_id": "10328aed03ecdc4cc94191ee45c55aaa62ba25d79c440ab05d4aee9d913a9acd"
+    },
+    {
+      "owners": [
+        {
+          "bundle_id": "hspl_c2_block_Finance:ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca",
+          "hsplid": "hspl_c2_block_Finance",
+          "ioc_id": "ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca"
+        }
+      ],
+      "rule": {
+        "capabilities": [
+          {
+            "capability": "AppendRuleActionCapability",
+            "detail": "FORWARD"
+          },
+          {
+            "capability": "ConnTrackStateConditionCapability",
+            "detail": "NEW"
+          },
+          {
+            "capability": "DestinationPortConditionCapability",
+            "detail": "8443"
+          },
+          {
+            "capability": "IpDestinationAddressConditionCapability",
+            "detail": "80.71.158.10"
+          },
+          {
+            "capability": "IpSourceAddressConditionCapability",
+            "detail": "10.20.20.0/24"
+          },
+          {
+            "capability": "MatchActionCapability",
+            "detail": "conntrack"
+          },
+          {
+            "capability": "RejectActionCapability",
+            "detail": ""
+          }
+        ],
+        "device": "CorpFirewall",
+        "nsf": "IpTables"
+      },
+      "rule_id": "3e3d75795628945ccd7e470375997f7404cdfcd3ed63319891bae974c0a28075"
+    },
+    {
+      "owners": [
+        {
+          "bundle_id": "hspl_c2_block_Employees:ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca",
+          "hsplid": "hspl_c2_block_Employees",
+          "ioc_id": "ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca"
+        }
+      ],
+      "rule": {
+        "capabilities": [
+          {
+            "capability": "AppendRuleActionCapability",
+            "detail": "FORWARD"
+          },
+          {
+            "capability": "ConnTrackStateConditionCapability",
+            "detail": "NEW"
+          },
+          {
+            "capability": "DestinationPortConditionCapability",
+            "detail": "8443"
+          },
+          {
+            "capability": "IpDestinationAddressConditionCapability",
+            "detail": "80.71.158.10"
+          },
+          {
+            "capability": "IpSourceAddressConditionCapability",
+            "detail": "10.20.10.0/24"
+          },
+          {
+            "capability": "MatchActionCapability",
+            "detail": "conntrack"
+          },
+          {
+            "capability": "RejectActionCapability",
+            "detail": ""
+          }
+        ],
+        "device": "CorpFirewall",
+        "nsf": "IpTables"
+      },
+      "rule_id": "4464385f7fb32183f070ec49da5e01990c9a0a2478aa5565356b505c44fec72e"
+    },
+    {
+      "owners": [
+        {
+          "bundle_id": "hspl_c2_block_Guests:ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca",
+          "hsplid": "hspl_c2_block_Guests",
+          "ioc_id": "ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca"
+        }
+      ],
+      "rule": {
+        "capabilities": [
+          {
+            "capability": "AppendRuleActionCapability",
+            "detail": "FORWARD"
+          },
+          {
+            "capability": "ConnTrackStateConditionCapability",
+            "detail": "NEW"
+          },
+          {
+            "capability": "DestinationPortConditionCapability",
+            "detail": "8443"
+          },
+          {
+            "capability": "IpDestinationAddressConditionCapability",
+            "detail": "80.71.158.10"
+          },
+          {
+            "capability": "IpSourceAddressConditionCapability",
+            "detail": "10.30.10.0/24"
+          },
+          {
+            "capability": "MatchActionCapability",
+            "detail": "conntrack"
+          },
+          {
+            "capability": "RejectActionCapability",
+            "detail": ""
+          }
+        ],
+        "device": "GuestFirewall",
+        "nsf": "IpTables"
+      },
+      "rule_id": "b73483509e76428802ea31d6e4e444840f53999c8610567f5638e9150aaf56df"
+    },
+    {
+      "owners": [
+        {
+          "bundle_id": "hspl_c2_block_Branch_Users:ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca",
+          "hsplid": "hspl_c2_block_Branch_Users",
+          "ioc_id": "ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca"
+        }
+      ],
+      "rule": {
+        "capabilities": [
+          {
+            "capability": "AppendRuleActionCapability",
+            "detail": "FORWARD"
+          },
+          {
+            "capability": "ConnTrackStateConditionCapability",
+            "detail": "NEW"
+          },
+          {
+            "capability": "DestinationPortConditionCapability",
+            "detail": "8443"
+          },
+          {
+            "capability": "IpDestinationAddressConditionCapability",
+            "detail": "80.71.158.10"
+          },
+          {
+            "capability": "IpSourceAddressConditionCapability",
+            "detail": "10.70.10.0/24"
+          },
+          {
+            "capability": "MatchActionCapability",
+            "detail": "conntrack"
+          },
+          {
+            "capability": "RejectActionCapability",
+            "detail": ""
+          }
+        ],
+        "device": "BranchFirewall",
+        "nsf": "IpTables"
+      },
+      "rule_id": "dc64bc1204b9aa6975f1e3020f3847e25c187f7ef4158f6170f117149c0fd369"
+    },
+    {
+      "owners": [
+        {
+          "bundle_id": "hspl_inbound_attacker:ioc-be5397975fec585c97893f16021688c15cca5f817b1cccdd3ce49334a0cbcb56",
+          "hsplid": "hspl_inbound_attacker",
+          "ioc_id": "ioc-be5397975fec585c97893f16021688c15cca5f817b1cccdd3ce49334a0cbcb56"
+        }
+      ],
+      "rule": {
+        "capabilities": [
+          {
+            "capability": "HttpReqHdrUserAgentConditionCapability",
+            "detail": "SilabRAT/1.0"
+          },
+          {
+            "capability": "RejectActionCapability",
+            "detail": ""
+          }
+        ],
+        "device": "WebApplicationFirewall",
+        "nsf": "ModSecurity"
+      },
+      "rule_id": "debd4f4769cc85f097bac490df9d7e68dcd57e4df708853717b3bd1d181259a1"
+    },
+    {
+      "owners": [
+        {
+          "bundle_id": "hspl_c2_block_Devices:ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca",
+          "hsplid": "hspl_c2_block_Devices",
+          "ioc_id": "ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca"
+        }
+      ],
+      "rule": {
+        "capabilities": [
+          {
+            "capability": "AppendRuleActionCapability",
+            "detail": "FORWARD"
+          },
+          {
+            "capability": "ConnTrackStateConditionCapability",
+            "detail": "NEW"
+          },
+          {
+            "capability": "DestinationPortConditionCapability",
+            "detail": "8443"
+          },
+          {
+            "capability": "IpDestinationAddressConditionCapability",
+            "detail": "80.71.158.10"
+          },
+          {
+            "capability": "IpSourceAddressConditionCapability",
+            "detail": "10.30.20.0/24"
+          },
+          {
+            "capability": "MatchActionCapability",
+            "detail": "conntrack"
+          },
+          {
+            "capability": "RejectActionCapability",
+            "detail": ""
+          }
+        ],
+        "device": "GuestFirewall",
+        "nsf": "IpTables"
+      },
+      "rule_id": "ee937d8358caf05062f492aa55cc9b164e085184ab6e3cca6bf445683846a793"
+    }
+  ],
+  "schema_version": 1,
+  "state_kind": "desired"
+}

@@ -1,0 +1,14 @@
+{
+  "active_effective_rules": 2,
+  "active_rule_labels": [
+    "I_B",
+    "C"
+  ],
+  "baseline_preserved": true,
+  "first_strike_retained_protection": true,
+  "last_owner_withdrawal_removed_two_rules": true,
+  "owner_B_domain_contributions": 0,
+  "pass": true,
+  "state": "S7",
+  "unnecessary_operations": 0
+}

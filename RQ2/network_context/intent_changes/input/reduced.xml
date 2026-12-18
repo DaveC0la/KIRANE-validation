@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:hspl-list xmlns:ns0="http://itrust6g-project.eu/hspl" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://itrust6g-project.eu/hspl hspl.xsd">
+
+    
+    <ns0:hspl id="hspl_inbound_attacker">
+        <ns0:subject>MaliciousHost</ns0:subject>
+        <ns0:action>is not authorized to access</ns0:action>
+        <ns0:object>PublicWebApp</ns0:object>
+    </ns0:hspl>
+
+    
+    <ns0:hspl id="hspl_c2_block">
+        <ns0:subject>Corporate_Users</ns0:subject>
+        <ns0:action>is not authorized to access</ns0:action>
+        <ns0:object>MaliciousC2Server</ns0:object>
+    </ns0:hspl>
+
+    
+    </ns0:hspl-list>

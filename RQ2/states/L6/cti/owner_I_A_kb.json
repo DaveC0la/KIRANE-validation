@@ -1,0 +1,14 @@
+[
+  {
+    "decayed": false,
+    "expiry_strikes": 2,
+    "seen_in_feed": true,
+    "snapshot_id": "NOVELTY-S6-SOURCE-A-OBS-02",
+    "source_id": "SRC-CIRCL-KRVTZ",
+    "status": "ownership_withdrawn",
+    "to_ids": false,
+    "type": "source-ipv4",
+    "value": "80.71.158.96/32",
+    "withdrawal_signal": "to_ids=0"
+  }
+]

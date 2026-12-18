@@ -1,0 +1,14 @@
+[
+  {
+    "decayed": false,
+    "expiry_strikes": 2,
+    "seen_in_feed": true,
+    "snapshot_id": "RQ2-S9-C-OBS-02",
+    "source_id": "RQ2-S9-controlled-invalidity",
+    "status": "ownership_withdrawn",
+    "to_ids": false,
+    "type": "destination-ipv4-tcp-port",
+    "value": "80.71.158.10:8443/TCP",
+    "withdrawal_signal": "to_ids=0"
+  }
+]

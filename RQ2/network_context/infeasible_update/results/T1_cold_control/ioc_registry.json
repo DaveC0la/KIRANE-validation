@@ -1,0 +1,12 @@
+{
+  "indicators": [
+    {
+      "ioc_id": "ioc-40bf7ce2036cad57cbc486b1a82adfa14f5b4ef7dfac30f94d01fbeab7f57232",
+      "origin_attribute": "destination-ip-address",
+      "origin_entity": "IndependentServer",
+      "type": "ip-dst",
+      "value": "80.71.159.10"
+    }
+  ],
+  "schema_version": 1
+}

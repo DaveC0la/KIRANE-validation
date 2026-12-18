@@ -1,0 +1,25 @@
+1796658018.349933 eth4  In  IP 10.30.10.10.39754 > 80.71.158.10.10213: Flags [S], seq 1215899387, win 64240, options [mss 1460,sackOK,TS val 2016778202 ecr 0,nop,wscale 7], length 0
+1796658018.349972 eth0  Out IP 203.0.113.2.39754 > 80.71.158.10.10213: Flags [S], seq 1215899387, win 64240, options [mss 1460,sackOK,TS val 2016778202 ecr 0,nop,wscale 7], length 0
+1796658018.353112 eth4  In  IP 10.30.10.10.39754 > 80.71.158.10.10213: Flags [.], ack 904002133, win 502, options [nop,nop,TS val 2016778205 ecr 1090363471], length 0
+1796658018.353135 eth0  Out IP 203.0.113.2.39754 > 80.71.158.10.10213: Flags [.], ack 904002133, win 502, options [nop,nop,TS val 2016778205 ecr 1090363471], length 0
+1796658018.353393 eth4  In  IP 10.30.10.10.39754 > 80.71.158.10.10213: Flags [P.], seq 0:15, ack 1, win 502, options [nop,nop,TS val 2016778206 ecr 1090363471], length 15
+1796658018.353409 eth0  Out IP 203.0.113.2.39754 > 80.71.158.10.10213: Flags [P.], seq 0:15, ack 1, win 502, options [nop,nop,TS val 2016778206 ecr 1090363471], length 15
+1796658018.356528 eth4  In  IP 10.30.10.10.39754 > 80.71.158.10.10213: Flags [.], ack 13, win 502, options [nop,nop,TS val 2016778209 ecr 1090363474], length 0
+1796658018.356544 eth0  Out IP 203.0.113.2.39754 > 80.71.158.10.10213: Flags [.], ack 13, win 502, options [nop,nop,TS val 2016778209 ecr 1090363474], length 0
+1796658018.357015 eth4  In  IP 10.30.10.10.39754 > 80.71.158.10.10213: Flags [F.], seq 15, ack 13, win 502, options [nop,nop,TS val 2016778209 ecr 1090363474], length 0
+1796658018.357031 eth0  Out IP 203.0.113.2.39754 > 80.71.158.10.10213: Flags [F.], seq 15, ack 13, win 502, options [nop,nop,TS val 2016778209 ecr 1090363474], length 0
+1796658018.357385 eth4  In  IP 10.30.10.10.39754 > 80.71.158.10.10213: Flags [.], ack 14, win 502, options [nop,nop,TS val 2016778209 ecr 1090363474], length 0
+1796658018.357398 eth0  Out IP 203.0.113.2.39754 > 80.71.158.10.10213: Flags [.], ack 14, win 502, options [nop,nop,TS val 2016778209 ecr 1090363474], length 0
+1796658019.325161 eth4  In  IP 10.30.10.10.45374 > 80.71.158.10.10214: Flags [S], seq 1838449806, win 64240, options [mss 1460,sackOK,TS val 2016780959 ecr 0,nop,wscale 7], length 0
+1796658019.325207 eth0  Out IP 203.0.113.2.45374 > 80.71.158.10.10214: Flags [S], seq 1838449806, win 64240, options [mss 1460,sackOK,TS val 2016780959 ecr 0,nop,wscale 7], length 0
+1796658019.328161 eth4  In  IP 10.30.10.10.45374 > 80.71.158.10.10214: Flags [.], ack 982046773, win 502, options [nop,nop,TS val 2016780962 ecr 1090366228], length 0
+1796658019.328181 eth0  Out IP 203.0.113.2.45374 > 80.71.158.10.10214: Flags [.], ack 982046773, win 502, options [nop,nop,TS val 2016780962 ecr 1090366228], length 0
+1796658019.328510 eth4  In  IP 10.30.10.10.45374 > 80.71.158.10.10214: Flags [P.], seq 0:15, ack 1, win 502, options [nop,nop,TS val 2016780963 ecr 1090366228], length 15
+1796658019.328524 eth0  Out IP 203.0.113.2.45374 > 80.71.158.10.10214: Flags [P.], seq 0:15, ack 1, win 502, options [nop,nop,TS val 2016780963 ecr 1090366228], length 15
+1796658019.331450 eth4  In  IP 10.30.10.10.45374 > 80.71.158.10.10214: Flags [.], ack 13, win 502, options [nop,nop,TS val 2016780966 ecr 1090366231], length 0
+1796658019.331475 eth0  Out IP 203.0.113.2.45374 > 80.71.158.10.10214: Flags [.], ack 13, win 502, options [nop,nop,TS val 2016780966 ecr 1090366231], length 0
+1796658019.331791 eth4  In  IP 10.30.10.10.45374 > 80.71.158.10.10214: Flags [F.], seq 15, ack 13, win 502, options [nop,nop,TS val 2016780966 ecr 1090366231], length 0
+1796658019.331809 eth0  Out IP 203.0.113.2.45374 > 80.71.158.10.10214: Flags [F.], seq 15, ack 13, win 502, options [nop,nop,TS val 2016780966 ecr 1090366231], length 0
+1796658019.332199 eth4  In  IP 10.30.10.10.45374 > 80.71.158.10.10214: Flags [.], ack 14, win 502, options [nop,nop,TS val 2016780966 ecr 1090366231], length 0
+1796658019.332216 eth0  Out IP 203.0.113.2.45374 > 80.71.158.10.10214: Flags [.], ack 14, win 502, options [nop,nop,TS val 2016780966 ecr 1090366231], length 0
+

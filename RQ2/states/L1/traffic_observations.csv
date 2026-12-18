@@ -1,0 +1,12 @@
+probe,source,http_status,return_code,target_url
+P1_srcip_blocked,mal_user,000,28,http://www.acme-corp.example/?refeng_rq2=RQ2_S1_a9bb11cac98d480ca44f039598e8da69_P1
+P2_UA_not_active,benign_web,200,0,http://www.acme-corp.example/?refeng_rq2=RQ2_S1_a9bb11cac98d480ca44f039598e8da69_P2
+P3_benign_ua,benign_web,200,0,http://www.acme-corp.example/?refeng_rq2=RQ2_S1_a9bb11cac98d480ca44f039598e8da69_P3
+P4_employee_domain,employee,200,0,http://malware-c2.example/
+P4_finance_domain,finance,200,0,http://malware-c2.example/
+P4_guest_host_domain,guest_host,200,0,http://malware-c2.example/
+P5_branch_user_domain,branch_user,200,0,http://malware-c2.example/
+P6_branch_user_benign,branch_user,200,0,http://allowed.utilities.com/
+P6_employee_benign,employee,200,0,http://allowed.utilities.com/
+P6_finance_benign,finance,200,0,http://allowed.utilities.com/
+P6_guest_host_benign,guest_host,200,0,http://allowed.utilities.com/

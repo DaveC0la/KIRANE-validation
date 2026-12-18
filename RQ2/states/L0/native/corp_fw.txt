@@ -1,0 +1,36 @@
+*filter
+:INPUT ACCEPT [157:15860]
+:FORWARD ACCEPT [0:0]
+:OUTPUT ACCEPT [228:17396]
+-A FORWARD -s 10.20.10.0/24 -d 10.40.20.0/24 -m conntrack --ctstate NEW -j DROP
+-A FORWARD -s 10.20.20.0/24 -d 10.40.20.0/24 -m conntrack --ctstate NEW -j DROP
+-A FORWARD -s 10.20.10.0/24 -d 10.20.20.0/24 -m conntrack --ctstate NEW -j DROP
+-A FORWARD -s 10.20.10.0/24 -d 10.10.10.0/24 -m conntrack --ctstate NEW -j DROP
+-A FORWARD -s 10.20.20.0/24 -d 10.10.10.0/24 -m conntrack --ctstate NEW -j DROP
+-A FORWARD -s 10.20.10.0/24 -d 10.10.20.0/24 -m conntrack --ctstate NEW -j DROP
+-A FORWARD -s 10.20.20.0/24 -d 10.10.20.0/24 -m conntrack --ctstate NEW -j DROP
+COMMIT
+*nat
+:PREROUTING ACCEPT [0:0]
+:INPUT ACCEPT [0:0]
+:OUTPUT ACCEPT [0:0]
+:POSTROUTING ACCEPT [0:0]
+:DOCKER_OUTPUT - [0:0]
+:DOCKER_POSTROUTING - [0:0]
+-A OUTPUT -d 127.0.0.11/32 -j DOCKER_OUTPUT
+-A POSTROUTING -d 127.0.0.11/32 -j DOCKER_POSTROUTING
+-A DOCKER_OUTPUT -d 127.0.0.11/32 -p tcp -m tcp --dport 53 -j DNAT --to-destination 127.0.0.11:46673
+-A DOCKER_OUTPUT -d 127.0.0.11/32 -p udp -m udp --dport 53 -j DNAT --to-destination 127.0.0.11:33068
+-A DOCKER_POSTROUTING -s 127.0.0.11/32 -p tcp -m tcp --sport 46673 -j SNAT --to-source :53
+-A DOCKER_POSTROUTING -s 127.0.0.11/32 -p udp -m udp --sport 33068 -j SNAT --to-source :53
+COMMIT
+-----COUNTERS-----
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 DROP       0    --  *      *       10.20.10.0/24        10.40.20.0/24        ctstate NEW
+    0     0 DROP       0    --  *      *       10.20.20.0/24        10.40.20.0/24        ctstate NEW
+    0     0 DROP       0    --  *      *       10.20.10.0/24        10.20.20.0/24        ctstate NEW
+    0     0 DROP       0    --  *      *       10.20.10.0/24        10.10.10.0/24        ctstate NEW
+    0     0 DROP       0    --  *      *       10.20.20.0/24        10.10.10.0/24        ctstate NEW
+    0     0 DROP       0    --  *      *       10.20.10.0/24        10.10.20.0/24        ctstate NEW
+    0     0 DROP       0    --  *      *       10.20.20.0/24        10.10.20.0/24        ctstate NEW

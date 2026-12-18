@@ -1,0 +1,13 @@
+{
+    "rq1_b1_01_guest_c2_ipport": [
+        [
+            "B1AccessFirewall",
+            "Guest_Access_Transit",
+            "GuestFirewall",
+            "Backbone",
+            "EgressProxy",
+            "Egress_Services",
+            "EdgeFirewall"
+        ]
+    ]
+}

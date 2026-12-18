@@ -1,0 +1,42 @@
+{
+    "hspl_inbound_attacker": [
+        [
+            "EdgeFirewall",
+            "IpTables"
+        ],
+        [
+            "WebApplicationFirewall",
+            "ModSecurity"
+        ]
+    ],
+    "hspl_c2_block_Branch_Users": [
+        [
+            "BranchFirewall",
+            "IpTables"
+        ]
+    ],
+    "hspl_c2_block_Devices": [
+        [
+            "GuestFirewall",
+            "IpTables"
+        ]
+    ],
+    "hspl_c2_block_Employees": [
+        [
+            "CorpFirewall",
+            "IpTables"
+        ]
+    ],
+    "hspl_c2_block_Finance": [
+        [
+            "CorpFirewall",
+            "IpTables"
+        ]
+    ],
+    "hspl_c2_block_Guests": [
+        [
+            "GuestFirewall",
+            "IpTables"
+        ]
+    ]
+}

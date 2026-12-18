@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "drop_counter_increased": true,
+    "firewalls_unchanged": true,
+    "icmp_to_c2_preserved": true,
+    "near_match_accepted_by_c2": true,
+    "near_match_application_reachable": true,
+    "near_match_syn_absent_at_branch": true,
+    "near_match_syn_at_c2": true,
+    "near_match_syn_at_edge_egress": true,
+    "near_match_syn_at_edge_ingress": true,
+    "owned_rule_still_installed": true,
+    "target_connection_times_out": true,
+    "target_not_accepted_by_c2": true,
+    "target_syn_absent_at_branch": true,
+    "target_syn_absent_at_c2": true,
+    "target_syn_absent_at_edge_egress": true,
+    "target_syn_at_edge_ingress": true
+  },
+  "checks_passed": 16,
+  "checks_total": 16,
+  "pass": true
+}

@@ -1,0 +1,32 @@
+{
+    "rq1_a7_01_outbound_domain_Branch_Users": [
+        [
+            "BranchProxy",
+            "Squid"
+        ]
+    ],
+    "rq1_a7_01_outbound_domain_Devices": [
+        [
+            "EgressProxy",
+            "Squid"
+        ]
+    ],
+    "rq1_a7_01_outbound_domain_Employees": [
+        [
+            "EgressProxy",
+            "Squid"
+        ]
+    ],
+    "rq1_a7_01_outbound_domain_Finance": [
+        [
+            "EgressProxy",
+            "Squid"
+        ]
+    ],
+    "rq1_a7_01_outbound_domain_Guests": [
+        [
+            "EgressProxy",
+            "Squid"
+        ]
+    ]
+}

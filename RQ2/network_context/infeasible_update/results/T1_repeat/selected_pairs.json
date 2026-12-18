@@ -1,0 +1,14 @@
+{
+    "rq1_c2_01_atomic_ip_socket": [
+        [
+            "EgressProxy",
+            "Squid"
+        ]
+    ],
+    "rq2_e2_independent": [
+        [
+            "IndependentProxy",
+            "Squid"
+        ]
+    ]
+}

@@ -1,0 +1,76 @@
+{
+  "bindings": [
+    {
+      "deployed_marker": "rq1_b2_01_wan_c2_ipport|EdgeFirewall|IpTables",
+      "device": "EdgeFirewall",
+      "nsf": "IpTables",
+      "rule_id": "51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1"
+    }
+  ],
+  "operations": [
+    {
+      "device": "EdgeFirewall",
+      "execution_result": "ok",
+      "job_id": "SIMULATED-add:51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1",
+      "kind": "add",
+      "nsf": "IpTables",
+      "operation_id": "add:51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1",
+      "rule_id": "51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1",
+      "status": "verified",
+      "verified_rule_present": true
+    }
+  ],
+  "ownership": [
+    {
+      "owners": [
+        {
+          "bundle_id": "e2-fixture-bundle-b",
+          "hsplid": "e2_fixture_owner_b",
+          "ioc_id": "e2-fixture-ioc-b"
+        },
+        {
+          "bundle_id": "rq1_b2_01_wan_c2_ipport:ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca",
+          "hsplid": "rq1_b2_01_wan_c2_ipport",
+          "ioc_id": "ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca"
+        }
+      ],
+      "rule": {
+        "capabilities": [
+          {
+            "capability": "AppendRuleActionCapability",
+            "detail": "FORWARD"
+          },
+          {
+            "capability": "ConnTrackStateConditionCapability",
+            "detail": "NEW"
+          },
+          {
+            "capability": "DestinationPortConditionCapability",
+            "detail": "10213"
+          },
+          {
+            "capability": "IpDestinationAddressConditionCapability",
+            "detail": "80.71.158.10"
+          },
+          {
+            "capability": "IpSourceAddressConditionCapability",
+            "detail": "10.80.10.10"
+          },
+          {
+            "capability": "MatchActionCapability",
+            "detail": "conntrack"
+          },
+          {
+            "capability": "RejectActionCapability",
+            "detail": ""
+          }
+        ],
+        "device": "EdgeFirewall",
+        "nsf": "IpTables"
+      },
+      "rule_id": "51c41f9b18152cd7f02ae1a5254bdca727f7b0984898832c4c2ed9805d0476f1"
+    }
+  ],
+  "schema_version": 1,
+  "state_kind": "lifecycle_state"
+}

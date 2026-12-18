@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "T1_no_desired_changes": true,
+    "T1_only_new_requirement_rejected": true,
+    "T1_registry_only_admitted": true,
+    "T1_rejected_condition_not_cached": true,
+    "T1_repeat_no_desired_changes": true,
+    "T1_repeat_only_new_requirement_rejected": true,
+    "T1_repeat_registry_only_admitted": true,
+    "T1_repeat_rejected_condition_not_cached": true,
+    "T1_repeat_same_owners": true,
+    "T1_repeat_same_pair": true,
+    "T1_repeat_same_rules": true,
+    "T1_same_owners": true,
+    "T1_same_pair": true,
+    "T1_same_rules": true,
+    "baseline_matches_c2": true,
+    "baseline_no_rejection": true,
+    "baseline_owner": true
+  },
+  "passed": true
+}

@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "b2_rule_still_absent": true,
+    "both_connections_accepted_by_c2": true,
+    "control_connection_allowed": true,
+    "control_syn_absent_at_branch": true,
+    "control_syn_at_edge": true,
+    "control_syn_reached_c2": true,
+    "firewall_configurations_unchanged": true,
+    "target_connection_allowed": true,
+    "target_syn_absent_at_branch": true,
+    "target_syn_at_edge": true,
+    "target_syn_reached_c2": true
+  },
+  "pass": true
+}

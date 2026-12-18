@@ -1,0 +1,7 @@
+phase,probe,source,proxy,url,user_agent,http_status,return_code
+baseline,control,benign_web,,http://www.acme-corp.example/?rq1_a1=control&phase=baseline,,200,0
+baseline,target,mal_user,,http://www.acme-corp.example/?rq1_a1=target&phase=baseline,,200,0
+deployed,control,benign_web,,http://www.acme-corp.example/?rq1_a1=control&phase=deployed,,200,0
+deployed,target,mal_user,,http://www.acme-corp.example/?rq1_a1=target&phase=deployed,,000,28
+restored,control,benign_web,,http://www.acme-corp.example/?rq1_a1=control&phase=reset,,200,0
+restored,target,mal_user,,http://www.acme-corp.example/?rq1_a1=target&phase=reset,,200,0

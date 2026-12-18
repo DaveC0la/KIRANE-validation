@@ -1,0 +1,49 @@
+{
+  "case_id": "RQ1-B2-01",
+  "checks": {
+    "drop_counter_increased": true,
+    "firewalls_unchanged": true,
+    "icmp_to_c2_preserved": true,
+    "near_match_accepted_by_c2": true,
+    "near_match_application_reachable": true,
+    "near_match_syn_absent_at_edge": true,
+    "near_match_syn_at_branch_egress": true,
+    "near_match_syn_at_branch_ingress": true,
+    "near_match_syn_at_c2": true,
+    "owned_rule_still_installed": true,
+    "target_connection_times_out": true,
+    "target_not_accepted_by_c2": true,
+    "target_syn_absent_at_branch_egress": true,
+    "target_syn_absent_at_c2": true,
+    "target_syn_absent_at_edge": true,
+    "target_syn_at_branch_ingress": true
+  },
+  "checks_passed": 16,
+  "checks_total": 16,
+  "counter_after": {
+    "bytes": 480,
+    "packets": 8
+  },
+  "counter_before": {
+    "bytes": 240,
+    "packets": 4
+  },
+  "deployment": "RULE_REMAINS_INSTALLED",
+  "near_match": {
+    "elapsed": 0.007,
+    "outcome": "CONNECTED",
+    "port": 10214,
+    "response": "B2_OK_10214\n"
+  },
+  "pass": true,
+  "restoration": "PENDING",
+  "routing": "T1_BRANCH",
+  "rule_sha256": "9ebdf3218c33fcf253823f16449ddf4e4c3fa30a13a3f452cfefc517638878ea",
+  "status": "B2_T1_ENFORCEMENT_PASS",
+  "target": {
+    "error": "TimeoutError('timed out')",
+    "outcome": "FAILED",
+    "port": 10213
+  },
+  "utc": "2026-12-07T14:58:29.985707+00:00"
+}

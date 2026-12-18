@@ -1,0 +1,9 @@
+{
+    "rq1_b2_01_wan_c2_ipport": [
+        [
+            "PrivateWANRouter",
+            "WAN_Transit",
+            "EdgeFirewall"
+        ]
+    ]
+}

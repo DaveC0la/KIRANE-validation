@@ -1,0 +1,48 @@
+{
+  "original_archive_sha256": "153634ec8e0fb3a9d8d6d60d25a1cfa0b9825482491b0b479c466094913551f8",
+  "original_benchmark_results_sha256": "9fc15752332bfd0d1a9cf83bc292f922ffea4f6f0e5ed2054afd716b0f719054",
+  "original_archive_name": "RQ1-AllocationQuality_reviewer_artifact.zip",
+  "validated_trace_entries": [
+    {
+      "case": "B1",
+      "input_name": "inputs/real/B1_01.json",
+      "trace_sha256": "b5d2675d14f1652630d8e64c033e06f25a1f041d31853cc7dd27926d0d6298d6",
+      "original_source_file": "/home/david/refeng-b1/RQ1-B1-01/logical_run/attempts/attempt_02/engine/ilp_greedy_comparison/placement_trace.json",
+      "original_source_file_sha256": "0a22a294bc91977c8469613c420476e6d5d0b0c5d9e9afdbbef8f8b121d44729",
+      "portable_input": "real/inputs/B1_01.json"
+    },
+    {
+      "case": "B2",
+      "input_name": "inputs/real/B2_01.json",
+      "trace_sha256": "02f66fa9e7d6a5b26c049387c502e36768b4a88d4e322884e27c5957bb6c21c4",
+      "original_source_file": "/home/david/refeng-b2/RQ1-B2-01/logical_run/T0/engine/ilp_greedy_comparison/placement_trace.json",
+      "original_source_file_sha256": "d8e9928278a4076f7439ea7b0ebf7574cfd7a1bae333386f332c1bc9e02a69b9",
+      "portable_input": "real/inputs/B2_01.json"
+    },
+    {
+      "case": "B2",
+      "input_name": "inputs/real/B2_02.json",
+      "trace_sha256": "45393968080a2153b0ffeb2b1811484f2c61dc0fcb038e4300ecfed88926ad01",
+      "original_source_file": "/home/david/refeng-b2/RQ1-B2-01/logical_run/T1/engine/ilp_greedy_comparison/placement_trace.json",
+      "original_source_file_sha256": "38b4b8fb2303396fb4b222a6d7764ddded30ec3f4cb16776d91b7ea224b5c1bd",
+      "portable_input": "real/inputs/B2_02.json"
+    },
+    {
+      "case": "B3",
+      "input_name": "inputs/real/B3_01.json",
+      "trace_sha256": "30a8a1462f827e62bf410f79ef64660fbe986a88f3ab360f9ff60ecd7ceaac41",
+      "original_source_file": "/home/david/refeng-b3/RQ1-B3-01/corrected_direct_tcp_v2/offline_run/T1/engine/ilp_greedy_comparison/placement_trace.json",
+      "original_source_file_sha256": "b1dd8970a38e45f36b57d56a44ab2b9f46010a4cf724d938c8d8146d333ad1ec",
+      "portable_input": "real/inputs/B3_01.json"
+    },
+    {
+      "case": "B3",
+      "input_name": "inputs/real/B3_02.json",
+      "trace_sha256": "8d07cf733c3b74a7d1d9c6ccd9127dc7dca67bab63efec861c749d416ae5c917",
+      "original_source_file": "/home/david/refeng-b3/RQ1-B3-01/corrected_direct_tcp_v2/offline_run/T0/engine/ilp_greedy_comparison/placement_trace.json",
+      "original_source_file_sha256": "90d3a69d9dd408fb5f4304b0c6f5dad4b0ad06a83c8ebdd5d2a7a1b5c7b42fe3",
+      "portable_input": "real/inputs/B3_02.json"
+    }
+  ],
+  "source_note": "Original archive was checked with its semantic verifier before extraction; it is left untouched."
+}

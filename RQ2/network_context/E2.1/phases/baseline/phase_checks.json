@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "access_capture_completed": true,
+    "access_firewall_absent_near_match": true,
+    "access_firewall_absent_target": true,
+    "bypass_still_active": true,
+    "firewall_configurations_unchanged": true,
+    "guest_employee_isolation": true,
+    "guest_iot_isolation": true,
+    "icmp_allowed": true,
+    "managed_rule_absent": true,
+    "near_match_absent_at_branch": true,
+    "near_match_accepted_c2": true,
+    "near_match_allowed": true,
+    "near_match_at_c2": true,
+    "near_match_at_edge_wan": true,
+    "near_match_at_guest_ingress": true,
+    "target_absent_at_branch": true,
+    "target_at_edge_ingress": true,
+    "target_at_guest_ingress": true,
+    "target_behavior": true,
+    "target_forwarded_by_guest": true,
+    "target_present_at_c2": true,
+    "target_present_at_edge_wan": true
+  },
+  "checks_passed": 22,
+  "checks_total": 22,
+  "pass": true,
+  "physical_deployment": false,
+  "scope": "T0 bypass; access firewall pre-positioned but link-isolated, irrespective of IPv4 forwarding sysctl"
+}

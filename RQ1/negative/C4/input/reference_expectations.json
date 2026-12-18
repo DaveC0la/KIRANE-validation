@@ -1,0 +1,13 @@
+{
+  "case": "C4",
+  "status": "FROZEN_BEFORE_EXECUTION",
+  "source": "RQ1/negative/C2 control and negative fixtures",
+  "feasible_intent": "rq1_c2_01_atomic_ip_socket",
+  "infeasible_intent": "rq1_c4_infeasible",
+  "expected_rejection": "No feasible atomic bundle placement",
+  "expected_rule_file": "expected_rules.json",
+  "expected_owner_hsplids": [
+    "rq1_c2_01_atomic_ip_socket"
+  ],
+  "deployment": "none"
+}

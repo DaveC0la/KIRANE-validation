@@ -1,0 +1,7 @@
+1796655410.434232 IP 203.0.113.6.56206 > 80.71.158.10.10214: Flags [S], seq 3047238389, win 64240, options [mss 1460,sackOK,TS val 3214423020 ecr 0,nop,wscale 7], length 0
+1796655410.437273 IP 203.0.113.6.56206 > 80.71.158.10.10214: Flags [.], ack 1864851553, win 502, options [nop,nop,TS val 3214423023 ecr 602986273], length 0
+1796655410.437553 IP 203.0.113.6.56206 > 80.71.158.10.10214: Flags [P.], seq 0:15, ack 1, win 502, options [nop,nop,TS val 3214423024 ecr 602986273], length 15
+1796655410.441543 IP 203.0.113.6.56206 > 80.71.158.10.10214: Flags [.], ack 13, win 502, options [nop,nop,TS val 3214423027 ecr 602986276], length 0
+1796655410.441872 IP 203.0.113.6.56206 > 80.71.158.10.10214: Flags [F.], seq 15, ack 13, win 502, options [nop,nop,TS val 3214423027 ecr 602986276], length 0
+1796655410.442360 IP 203.0.113.6.56206 > 80.71.158.10.10214: Flags [.], ack 14, win 502, options [nop,nop,TS val 3214423028 ecr 602986276], length 0
+

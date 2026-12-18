@@ -1,0 +1,12 @@
+1796659963.763532 IP 10.30.10.10.58292 > 80.71.158.10.10213: Flags [S], seq 21888938, win 64240, options [mss 1460,sackOK,TS val 2018851461 ecr 0,nop,wscale 7], length 0
+1796659964.797264 IP 10.30.10.10.58292 > 80.71.158.10.10213: Flags [S], seq 21888938, win 64240, options [mss 1460,sackOK,TS val 2018852495 ecr 0,nop,wscale 7], length 0
+1796659965.818600 IP 10.30.10.10.58292 > 80.71.158.10.10213: Flags [S], seq 21888938, win 64240, options [mss 1460,sackOK,TS val 2018853516 ecr 0,nop,wscale 7], length 0
+1796659966.847490 IP 10.30.10.10.58292 > 80.71.158.10.10213: Flags [S], seq 21888938, win 64240, options [mss 1460,sackOK,TS val 2018854545 ecr 0,nop,wscale 7], length 0
+1796659967.870611 IP 10.30.10.10.58292 > 80.71.158.10.10213: Flags [S], seq 21888938, win 64240, options [mss 1460,sackOK,TS val 2018855568 ecr 0,nop,wscale 7], length 0
+1796659971.405588 IP 10.30.10.10.49930 > 80.71.158.10.10214: Flags [S], seq 3327483772, win 64240, options [mss 1460,sackOK,TS val 2018859103 ecr 0,nop,wscale 7], length 0
+1796659971.408733 IP 10.30.10.10.49930 > 80.71.158.10.10214: Flags [.], ack 2589093475, win 502, options [nop,nop,TS val 2018859107 ecr 1092444372], length 0
+1796659971.408944 IP 10.30.10.10.49930 > 80.71.158.10.10214: Flags [P.], seq 0:15, ack 1, win 502, options [nop,nop,TS val 2018859107 ecr 1092444372], length 15
+1796659971.412245 IP 10.30.10.10.49930 > 80.71.158.10.10214: Flags [.], ack 13, win 502, options [nop,nop,TS val 2018859110 ecr 1092444375], length 0
+1796659971.412439 IP 10.30.10.10.49930 > 80.71.158.10.10214: Flags [F.], seq 15, ack 13, win 502, options [nop,nop,TS val 2018859110 ecr 1092444375], length 0
+1796659971.413257 IP 10.30.10.10.49930 > 80.71.158.10.10214: Flags [.], ack 14, win 502, options [nop,nop,TS val 2018859111 ecr 1092444375], length 0
+

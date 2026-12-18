@@ -1,0 +1,25 @@
+[
+    {
+        "hsplid": "rq2_e2_independent",
+        "device": "IndependentProxy",
+        "nsf": "Squid",
+        "capabilities": [
+            {
+                "capability": "DestinationPortConditionCapability",
+                "detail": "10213"
+            },
+            {
+                "capability": "IpDestinationAddressConditionCapability",
+                "detail": "80.71.159.10"
+            },
+            {
+                "capability": "IpSourceAddressConditionCapability",
+                "detail": "10.30.10.10"
+            },
+            {
+                "capability": "RejectActionCapability",
+                "detail": ""
+            }
+        ]
+    }
+]

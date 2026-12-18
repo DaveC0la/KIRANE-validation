@@ -1,0 +1,72 @@
+{
+    "hspl_malweb_block_Branch_Users": [
+        [
+            "BranchProxy",
+            "Squid"
+        ]
+    ],
+    "hspl_malweb_block_Devices": [
+        [
+            "EgressProxy",
+            "Squid"
+        ]
+    ],
+    "hspl_malweb_block_Employees": [
+        [
+            "EgressProxy",
+            "Squid"
+        ]
+    ],
+    "hspl_malweb_block_Finance": [
+        [
+            "EgressProxy",
+            "Squid"
+        ]
+    ],
+    "hspl_malweb_block_Guests": [
+        [
+            "EgressProxy",
+            "Squid"
+        ]
+    ],
+    "hspl_inbound_attacker": [
+        [
+            "EdgeFirewall",
+            "IpTables"
+        ],
+        [
+            "WebApplicationFirewall",
+            "ModSecurity"
+        ]
+    ],
+    "hspl_c2_block_Branch_Users": [
+        [
+            "BranchFirewall",
+            "IpTables"
+        ]
+    ],
+    "hspl_c2_block_Devices": [
+        [
+            "GuestFirewall",
+            "IpTables"
+        ]
+    ],
+    "hspl_c2_block_Employees": [
+        [
+            "CorpFirewall",
+            "IpTables"
+        ]
+    ],
+    "hspl_c2_block_Finance": [
+        [
+            "CorpFirewall",
+            "IpTables"
+        ]
+    ],
+    "hspl_c2_block_Guests": [
+        [
+            "GuestFirewall",
+            "IpTables"
+        ]
+    ]
+}

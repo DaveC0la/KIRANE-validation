@@ -1,0 +1,269 @@
+{
+  "state": "S5",
+  "kind": "physical checks after S5 transition",
+  "checks": {
+    "physical_branch_proxy": true,
+    "physical_edge_fw": true,
+    "physical_egress_proxy": true,
+    "physical_waf": true
+  },
+  "all_passed": true,
+  "probe_count": 32,
+  "original_file": "RQ2/continuity/s3_traffic_gate/s3_traffic_50c2c3660721.json",
+  "original_sha256": "ac2b4181ea634f57ffb640705b3ee33518d3b96492c5e429ef9067dbe1481fad",
+  "probes": {
+    "C2_address_nearmatch": {
+      "device": "employee",
+      "expected_http": null,
+      "expected_rc": 0,
+      "http_status": null,
+      "rc": 0,
+      "pass": true
+    },
+    "C2_port_nearmatch": {
+      "device": "employee",
+      "expected_http": null,
+      "expected_rc": 0,
+      "http_status": null,
+      "rc": 0,
+      "pass": true
+    },
+    "C2_target": {
+      "device": "employee",
+      "expected_http": null,
+      "expected_rc": 0,
+      "http_status": null,
+      "rc": 0,
+      "pass": true
+    },
+    "S1_source_ip_denied": {
+      "device": "mal_user",
+      "expected_http": "000",
+      "expected_rc": 28,
+      "http_status": "000",
+      "rc": 28,
+      "pass": true
+    },
+    "S2_user_agent_denied": {
+      "device": "benign_web",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "baseline_denied": {
+      "device": "employee",
+      "rc": 1,
+      "pass": true
+    },
+    "benign_ingress_allowed": {
+      "device": "benign_web",
+      "expected_http": "200",
+      "expected_rc": 0,
+      "http_status": "200",
+      "rc": 0,
+      "pass": true
+    },
+    "branch_user_benign": {
+      "device": "branch_user",
+      "expected_http": "200",
+      "expected_rc": 0,
+      "http_status": "200",
+      "rc": 0,
+      "pass": true
+    },
+    "branch_user_direct_ip": {
+      "device": "branch_user",
+      "expected_http": "200",
+      "expected_rc": 0,
+      "http_status": "200",
+      "rc": 0,
+      "pass": true
+    },
+    "branch_user_other_path": {
+      "device": "branch_user",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "branch_user_subdomain": {
+      "device": "branch_user",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "branch_user_target": {
+      "device": "branch_user",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "employee_benign": {
+      "device": "employee",
+      "expected_http": "200",
+      "expected_rc": 0,
+      "http_status": "200",
+      "rc": 0,
+      "pass": true
+    },
+    "employee_direct_ip": {
+      "device": "employee",
+      "expected_http": "200",
+      "expected_rc": 0,
+      "http_status": "200",
+      "rc": 0,
+      "pass": true
+    },
+    "employee_other_path": {
+      "device": "employee",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "employee_subdomain": {
+      "device": "employee",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "employee_target": {
+      "device": "employee",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "finance_benign": {
+      "device": "finance",
+      "expected_http": "200",
+      "expected_rc": 0,
+      "http_status": "200",
+      "rc": 0,
+      "pass": true
+    },
+    "finance_direct_ip": {
+      "device": "finance",
+      "expected_http": "200",
+      "expected_rc": 0,
+      "http_status": "200",
+      "rc": 0,
+      "pass": true
+    },
+    "finance_other_path": {
+      "device": "finance",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "finance_subdomain": {
+      "device": "finance",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "finance_target": {
+      "device": "finance",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "guest_host_benign": {
+      "device": "guest_host",
+      "expected_http": "200",
+      "expected_rc": 0,
+      "http_status": "200",
+      "rc": 0,
+      "pass": true
+    },
+    "guest_host_direct_ip": {
+      "device": "guest_host",
+      "expected_http": "200",
+      "expected_rc": 0,
+      "http_status": "200",
+      "rc": 0,
+      "pass": true
+    },
+    "guest_host_other_path": {
+      "device": "guest_host",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "guest_host_subdomain": {
+      "device": "guest_host",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "guest_host_target": {
+      "device": "guest_host",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "iot_device_benign": {
+      "device": "iot_device",
+      "expected_http": "200",
+      "expected_rc": 0,
+      "http_status": "200",
+      "rc": 0,
+      "pass": true
+    },
+    "iot_device_direct_ip": {
+      "device": "iot_device",
+      "expected_http": "200",
+      "expected_rc": 0,
+      "http_status": "200",
+      "rc": 0,
+      "pass": true
+    },
+    "iot_device_other_path": {
+      "device": "iot_device",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "iot_device_subdomain": {
+      "device": "iot_device",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    },
+    "iot_device_target": {
+      "device": "iot_device",
+      "expected_http": "403",
+      "expected_rc": 0,
+      "http_status": "403",
+      "rc": 0,
+      "pass": true
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "bindings": [
+    {
+      "deployed_marker": "rq1_b3_01_guest_c2_ipport|EdgeFirewall|IpTables",
+      "device": "EdgeFirewall",
+      "nsf": "IpTables",
+      "rule_id": "8b1c5ed182318b854b31b7566ee94ee35d33aa14bb0dedbc0e02af9f3e55a8c1"
+    },
+    {
+      "deployed_marker": "rq1_b3_01_guest_c2_ipport|GuestFirewall|IpTables",
+      "device": "GuestFirewall",
+      "nsf": "IpTables",
+      "rule_id": "deb113b9aed004753c6febb69cfbdbf8234caec8cbd9163b6e070a07f77c9329"
+    }
+  ],
+  "operations": [
+    {
+      "device": "EdgeFirewall",
+      "execution_result": "ok",
+      "job_id": "B3-p2_add-harness-8b1c5ed182318b854b31b7566ee94ee35d33aa14bb0dedbc0e02af9f3e55a8c1",
+      "kind": "add",
+      "nsf": "IpTables",
+      "operation_id": "add:8b1c5ed182318b854b31b7566ee94ee35d33aa14bb0dedbc0e02af9f3e55a8c1",
+      "rule_id": "8b1c5ed182318b854b31b7566ee94ee35d33aa14bb0dedbc0e02af9f3e55a8c1",
+      "status": "verified",
+      "verified_rule_present": true
+    },
+    {
+      "device": "GuestFirewall",
+      "execution_result": "ok",
+      "job_id": "B3-P1-harness-deb113b9aed004753c6febb69cfbdbf8234caec8cbd9163b6e070a07f77c9329",
+      "kind": "add",
+      "nsf": "IpTables",
+      "operation_id": "add:deb113b9aed004753c6febb69cfbdbf8234caec8cbd9163b6e070a07f77c9329",
+      "rule_id": "deb113b9aed004753c6febb69cfbdbf8234caec8cbd9163b6e070a07f77c9329",
+      "status": "verified",
+      "verified_rule_present": true
+    },
+    {
+      "device": "GuestFirewall",
+      "execution_result": "ok",
+      "job_id": "B3-p2_remove-harness-deb113b9aed004753c6febb69cfbdbf8234caec8cbd9163b6e070a07f77c9329",
+      "kind": "remove",
+      "nsf": "IpTables",
+      "operation_id": "remove:deb113b9aed004753c6febb69cfbdbf8234caec8cbd9163b6e070a07f77c9329",
+      "rule_id": "deb113b9aed004753c6febb69cfbdbf8234caec8cbd9163b6e070a07f77c9329",
+      "status": "verified",
+      "verified_rule_present": false
+    }
+  ],
+  "ownership": [
+    {
+      "owners": [
+        {
+          "bundle_id": "rq1_b3_01_guest_c2_ipport:ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca",
+          "hsplid": "rq1_b3_01_guest_c2_ipport",
+          "ioc_id": "ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca"
+        }
+      ],
+      "rule": {
+        "capabilities": [
+          {
+            "capability": "AppendRuleActionCapability",
+            "detail": "FORWARD"
+          },
+          {
+            "capability": "ConnTrackStateConditionCapability",
+            "detail": "NEW"
+          },
+          {
+            "capability": "DestinationPortConditionCapability",
+            "detail": "10213"
+          },
+          {
+            "capability": "IpDestinationAddressConditionCapability",
+            "detail": "80.71.158.10"
+          },
+          {
+            "capability": "IpSourceAddressConditionCapability",
+            "detail": "10.30.10.10"
+          },
+          {
+            "capability": "MatchActionCapability",
+            "detail": "conntrack"
+          },
+          {
+            "capability": "RejectActionCapability",
+            "detail": ""
+          }
+        ],
+        "device": "EdgeFirewall",
+        "nsf": "IpTables"
+      },
+      "rule_id": "8b1c5ed182318b854b31b7566ee94ee35d33aa14bb0dedbc0e02af9f3e55a8c1"
+    }
+  ],
+  "schema_version": 1,
+  "state_kind": "lifecycle_state"
+}

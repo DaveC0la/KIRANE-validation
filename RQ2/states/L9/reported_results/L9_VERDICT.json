@@ -1,0 +1,12 @@
+{
+  "active_effective_rules": 0,
+  "all_managed_rules_absent": true,
+  "baseline_controls_preserved": true,
+  "historical_bindings": 5,
+  "pass": true,
+  "s0_firewall_filter_baselines_restored": true,
+  "state": "S9",
+  "unnecessary_operations": 0,
+  "verified_additions": 5,
+  "verified_removals": 5
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "event": "INTENT_REJECTED",
+    "details": {
+      "errors": [
+        {
+          "detail": "Required condition bundles cannot be enforced on every relevant path",
+          "hsplid": "rq1_c2_01_atomic_ip_socket",
+          "message": "No feasible atomic bundle placement"
+        }
+      ],
+      "instance_ids": [
+        "rq1_c2_01_atomic_ip_socket"
+      ],
+      "intent_id": "rq1_c2_01_atomic_ip_socket"
+    }
+  }
+]

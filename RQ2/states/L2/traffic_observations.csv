@@ -1,0 +1,14 @@
+probe,source,http_status,return_code,target_url
+P1_S1_retained,mal_user,000,28,http://www.acme-corp.example/?refeng_rq2=RQ2_S2_fa79dd9eaa504fb4bd410305586f8bdb_P1
+P2_S2_containing,benign_web,403,0,http://www.acme-corp.example/?refeng_rq2=RQ2_S2_fa79dd9eaa504fb4bd410305586f8bdb_P2_contains
+P2_S2_exact,benign_web,403,0,http://www.acme-corp.example/?refeng_rq2=RQ2_S2_fa79dd9eaa504fb4bd410305586f8bdb_P2
+P3_benign,benign_web,200,0,http://www.acme-corp.example/?refeng_rq2=RQ2_S2_fa79dd9eaa504fb4bd410305586f8bdb_P3
+P3_nearmatch,benign_web,200,0,http://www.acme-corp.example/?refeng_rq2=RQ2_S2_fa79dd9eaa504fb4bd410305586f8bdb_P3_nearmatch
+P4_branch_user_domain,branch_user,200,0,http://malware-c2.example/
+P4_employee_domain,employee,200,0,http://malware-c2.example/
+P4_finance_domain,finance,200,0,http://malware-c2.example/
+P4_guest_host_domain,guest_host,200,0,http://malware-c2.example/
+P6_branch_user_benign,branch_user,200,0,http://allowed.utilities.com/
+P6_employee_benign,employee,200,0,http://allowed.utilities.com/
+P6_finance_benign,finance,200,0,http://allowed.utilities.com/
+P6_guest_host_benign,guest_host,200,0,http://allowed.utilities.com/

@@ -1,0 +1,3 @@
+# B — Context-sensitive allocation
+
+B1 changes the topology by introducing an access firewall, B2 changes forwarding toward an alternative firewall, and B3 changes the set of management-eligible controls without changing the route. Each case includes the policy, T0/T1 model fixtures, independent expected allocation and observed physical results. The `logical/` subdirectories also provide T0 and T1 allocations from cold and warm execution, and repeat execution under unchanged inputs. The persistent physical relocation campaigns based on these scenarios are documented in [RQ2/network_context](../../RQ2/network_context/).

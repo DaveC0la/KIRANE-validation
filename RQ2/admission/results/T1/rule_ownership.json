@@ -1,0 +1,38 @@
+{
+  "rules": [
+    {
+      "owners": [
+        {
+          "bundle_id": "rq1_c2_01_atomic_ip_socket:ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca",
+          "hsplid": "rq1_c2_01_atomic_ip_socket",
+          "ioc_id": "ioc-d30e980c211c6c769b56391f34b21e1cedbd4282c0e8d32cdbe7a0a129b092ca"
+        }
+      ],
+      "rule": {
+        "capabilities": [
+          {
+            "capability": "DestinationPortConditionCapability",
+            "detail": "10213"
+          },
+          {
+            "capability": "IpDestinationAddressConditionCapability",
+            "detail": "80.71.158.10"
+          },
+          {
+            "capability": "IpSourceAddressConditionCapability",
+            "detail": "10.30.10.10"
+          },
+          {
+            "capability": "RejectActionCapability",
+            "detail": ""
+          }
+        ],
+        "device": "EgressProxy",
+        "nsf": "Squid"
+      },
+      "rule_id": "6b8dd17f35c497090827088877e6177c18beb775f4bed6473773d4a7c39c71ea"
+    }
+  ],
+  "schema_version": 1,
+  "state_kind": "desired"
+}

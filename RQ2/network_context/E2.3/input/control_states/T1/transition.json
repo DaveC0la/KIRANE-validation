@@ -1,0 +1,9 @@
+{
+  "case_id": "RQ1-B3-01",
+  "trigger": "After T0 has passed enforcement and restoration",
+  "change": "Stop accepting new RefinementEngine rules for guest_fw in the cloned lab rule-applier",
+  "control_removed": "(GuestFirewall, IpTables) for new managed-rule placement",
+  "preserve": "GuestFirewall stays physically inline with baseline forwarding and guest isolation rules",
+  "apply": "Copy control_states/T1/apply-rules.ps1 over the cloned kathara_lab/apply-rules.ps1 only during guarded T1 transition",
+  "no_automatic_transition": true
+}

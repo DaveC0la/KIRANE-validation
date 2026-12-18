@@ -1,0 +1,31 @@
+[
+  {
+    "event": "INFEASIBLE_UPDATE",
+    "details": {
+      "attempted_paths": {
+        "rq1_c2_01_atomic_ip_socket": [
+          [
+            "EgressProxy",
+            "InspectionTransit",
+            "WebApplicationFirewall"
+          ],
+          [
+            "BypassWAF"
+          ]
+        ]
+      },
+      "current_coverage_established": false,
+      "failed_intents": {
+        "rq1_c2_01_atomic_ip_socket": [
+          {
+            "detail": "Required condition bundles cannot be enforced on every relevant path",
+            "hsplid": "rq1_c2_01_atomic_ip_socket",
+            "message": "No feasible atomic bundle placement"
+          }
+        ]
+      },
+      "previous_desired_state_retained": true,
+      "status": "update_rejected"
+    }
+  }
+]

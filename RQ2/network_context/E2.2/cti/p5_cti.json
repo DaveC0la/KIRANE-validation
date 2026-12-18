@@ -1,0 +1,15 @@
+[
+  {
+    "decayed": false,
+    "expiry_strikes": 2,
+    "last_checked": "2026-12-07T15:02:50.941693+00:00",
+    "ownership_withdrawn_at": "2026-12-07T15:02:50.941693+00:00",
+    "seen_in_feed": true,
+    "status": "ownership_withdrawn",
+    "to_ids": false,
+    "type": "ip-dst",
+    "valid_until": null,
+    "value": "80.71.158.10",
+    "withdrawal_signal": "to_ids=0"
+  }
+]

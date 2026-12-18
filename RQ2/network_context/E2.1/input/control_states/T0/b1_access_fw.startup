@@ -1,0 +1,8 @@
+#!/bin/sh
+# E2.1 T0: pre-positioned, disabled access firewall.
+ip link set eth0 down
+ip link set eth1 down
+sysctl -w net.ipv4.ip_forward=0
+iptables -P FORWARD ACCEPT
+iptables -P INPUT ACCEPT
+iptables -P OUTPUT ACCEPT
